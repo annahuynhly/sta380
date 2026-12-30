@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.5.57">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Function, Test, and Vignette Implementations – STA380 Course Webpage</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../">
+<script src="../../../site_libs/quarto-html/quarto.js"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../../styles.css">
+</head>
+
+<body class="nav-fixed">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title">STA380 Course Webpage</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../home.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-course-information" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Course Information</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-course-information">    
+        <li>
+    <a class="dropdown-item" href="../../../pages/outline.html">
+ <span class="dropdown-text">Course Outline</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../pages/coursefor.html">
+ <span class="dropdown-text">Who This Course is For</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-agenda" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Agenda</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-agenda">    
+        <li>
+    <a class="dropdown-item" href="../../../pages/2027/agenda.html">
+ <span class="dropdown-text">2027</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../pages/2026/agenda.html">
+ <span class="dropdown-text">2026</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-lectures" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Lectures</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-lectures">    
+        <li>
+    <a class="dropdown-item" href="../../../pages/2027/lectures.html">
+ <span class="dropdown-text">2027</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../pages/2026/lectures.html">
+ <span class="dropdown-text">2026</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-tutorials" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Tutorials</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-tutorials">    
+        <li>
+    <a class="dropdown-item" href="../../../pages/2027/tutorial.html">
+ <span class="dropdown-text">2027</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../pages/2026/tutorial.html">
+ <span class="dropdown-text">2026</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-project" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Project</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-project">    
+        <li>
+    <a class="dropdown-item" href="../../../pages/2027/project/project_outline.html">
+ <span class="dropdown-text">Project Outline</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../pages/2027/project/group_formation.html">
+ <span class="dropdown-text">1. Group Formation</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../pages/2027/project/proposal.html">
+ <span class="dropdown-text">2. Proposal</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../pages/2027/project/implementation.html">
+ <span class="dropdown-text">3. Implementations</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../pages/2027/project/synthesis.html">
+ <span class="dropdown-text">4. Synthesis and Website</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../pages/2027/project/peer_review.html">
+ <span class="dropdown-text">5. Peer Review</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-other" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Other</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-other">    
+        <li>
+    <a class="dropdown-item" href="../../../pages/other/ref.html">
+ <span class="dropdown-text">Reference Letters</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../../pages/other/reading.html">
+ <span class="dropdown-text">Research Information</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#write-your-algorithms-from-scratch" id="toc-write-your-algorithms-from-scratch" class="nav-link active" data-scroll-target="#write-your-algorithms-from-scratch">Write Your Algorithms from Scratch</a></li>
+  <li><a href="#submission-requirements" id="toc-submission-requirements" class="nav-link" data-scroll-target="#submission-requirements">Submission Requirements</a>
+  <ul class="collapse">
+  <li><a href="#function-code" id="toc-function-code" class="nav-link" data-scroll-target="#function-code">1. Function Code</a></li>
+  <li><a href="#testing-code" id="toc-testing-code" class="nav-link" data-scroll-target="#testing-code">2. Testing Code</a></li>
+  <li><a href="#vignette" id="toc-vignette" class="nav-link" data-scroll-target="#vignette">3. Vignette</a></li>
+  </ul></li>
+  <li><a href="#rubric" id="toc-rubric" class="nav-link" data-scroll-target="#rubric">Rubric</a></li>
+  <li><a href="#suggested-task-order" id="toc-suggested-task-order" class="nav-link" data-scroll-target="#suggested-task-order">Suggested Task Order</a></li>
+  <li><a href="#project-example" id="toc-project-example" class="nav-link" data-scroll-target="#project-example">Project Example</a></li>
+  <li><a href="#video-tutorials" id="toc-video-tutorials" class="nav-link" data-scroll-target="#video-tutorials">Video Tutorials</a>
+  <ul class="collapse">
+  <li><a href="#video-for-testthat" id="toc-video-for-testthat" class="nav-link" data-scroll-target="#video-for-testthat">Video for <code>testthat</code></a></li>
+  <li><a href="#video-for-roxygen2-comments" id="toc-video-for-roxygen2-comments" class="nav-link" data-scroll-target="#video-for-roxygen2-comments">Video for <code>roxygen2</code> Comments</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Function, Test, and Vignette Implementations</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Due date:</strong> March 24, 2027 at 11:59pm</p>
+<p><strong>Weight:</strong> 4%</p>
+<p>For this checkpoint, you will submit the core code for your R package. See the <a href="../../../pages/2027/project/project_outline.html">project outline</a> for the requirements of your topic.</p>
+<p>The purpose is to show that you can</p>
+<ul>
+<li><p><strong>Write functions for your chosen topic.</strong></p>
+<ul>
+<li>If you need help writing functions, see <a href="https://intro2r.com/prog_r.html">Chapter 7 of An Introduction to R</a>. The <a href="https://www.burns-stat.com/pages/Tutor/R_inferno.pdf">R Inferno</a> covers common problems in R code.</li>
+</ul></li>
+<li><p><strong>Verify that your functions work by writing tests.</strong></p>
+<ul>
+<li>We will use the <code>testthat</code> package. See <a href="https://r-pkgs.org/testing-basics.html">Chapter 13 of R Packages</a>.</li>
+</ul></li>
+<li><p><strong>Write documentation and a vignette.</strong></p>
+<ul>
+<li><p>Write documentation as <a href="https://roxygen2.r-lib.org/articles/roxygen2.html"><code>roxygen2</code></a> comments above each function. <a href="https://r-pkgs.org/man.html">Chapter 16 of R Packages</a> explains this in detail.</p></li>
+<li><p>Write your vignette in R Markdown (<code>.Rmd</code>). See <a href="https://r-pkgs.org/vignettes.html">Chapter 17 of R Packages</a>.</p></li>
+<li><p>You may use Quarto (<code>.qmd</code>) if you prefer, but I recommend R Markdown because I (personally) have had more issues with Quarto vignettes. If you choose Quarto, you are responsible for making it work with your package.</p></li>
+</ul></li>
+</ul>
+<p>You <strong>do not</strong> need to create an R package yet. That is part of the next checkpoint.</p>
+<section id="write-your-algorithms-from-scratch" class="level1">
+<h1>Write Your Algorithms from Scratch</h1>
+<p>The main goal of this project is to show that you understand how your method works. <strong>Write your algorithms yourself using base R, and avoid external packages.</strong> Here, “base R” means the packages that come with R, such as <code>base</code>, <code>stats</code>, and <code>graphics</code>.</p>
+<p>Base R already implements some of these methods. Do not call those functions to do the work of your algorithm. The table below shows what is permitted for each type of topic.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>If your topic is</th>
+<th>You may use</th>
+<th>Write yourself</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Inverse-transform or acceptance-rejection</td>
+<td><code>runif()</code>, and draws from your proposal distribution</td>
+<td>The sampler for your target distribution (e.g., do not return <code>rexp()</code> output)</td>
+</tr>
+<tr class="even">
+<td>Convolution or mixture methods</td>
+<td>Random draws for the components</td>
+<td>The step that combines the components</td>
+</tr>
+<tr class="odd">
+<td>Monte Carlo inference</td>
+<td>Random draws for your data, and quantile functions for critical values</td>
+<td>The test statistic, estimators, loss functions, and simulation loop (e.g., do not call <code>t.test()</code>)</td>
+</tr>
+<tr class="even">
+<td>Resampling methods</td>
+<td><code>sample()</code>, <code>mean()</code>, <code>var()</code>, <code>quantile()</code></td>
+<td>The resampling procedure and test statistic (e.g., do not use the <code>boot</code> package or <code>ks.test()</code>)</td>
+</tr>
+</tbody>
+</table>
+<p>You may use built-in functions to <strong>check</strong> your results. For example, your tests can compare your test statistic to the one from <code>t.test()</code>, or your simulated values to the theoretical mean and variance.</p>
+<p>You may use <code>testthat</code> for tests, <code>knitr</code> and <code>rmarkdown</code> (or <code>quarto</code>) for your vignette, and <code>ggplot2</code> for graphs. If you think your algorithm needs another package, ask me first.</p>
+</section>
+<section id="submission-requirements" class="level1">
+<h1>Submission Requirements</h1>
+<p>Submit the following to your group’s GitHub repository.</p>
+<section id="function-code" class="level3">
+<h3 class="anchored" data-anchor-id="function-code">1. Function Code</h3>
+<ul>
+<li><p>An <code>.R</code> file containing all functions for your project.</p></li>
+<li><p><code>roxygen2</code> comments above each function.</p></li>
+</ul>
+</section>
+<section id="testing-code" class="level3">
+<h3 class="anchored" data-anchor-id="testing-code">2. Testing Code</h3>
+<ul>
+<li><p>A separate <code>.R</code> file with all of your tests, written using <code>testthat</code>.</p></li>
+<li><p>Since you do not have a package yet, load your functions and then run the test file. Change the file names to match yours.</p></li>
+</ul>
+<div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">source</span>(<span class="st">"functions.R"</span>)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>testthat<span class="sc">::</span><span class="fu">test_file</span>(<span class="st">"tests.R"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<ul>
+<li>Simulation results change from run to run. Use <code>set.seed()</code> and allow a reasonable tolerance when comparing numbers.</li>
+</ul>
+</section>
+<section id="vignette" class="level3">
+<h3 class="anchored" data-anchor-id="vignette">3. Vignette</h3>
+<ul>
+<li><p>An <code>.Rmd</code> file (or <code>.qmd</code>, see above) that</p>
+<ul>
+<li><p>Explains your statistical concept,</p></li>
+<li><p>Shows how to use your functions,</p></li>
+<li><p>Includes some assumption checks (e.g., a histogram or Q–Q plot of your simulated values), and</p></li>
+<li><p>Features your graphs.</p></li>
+</ul></li>
+<li><p>A rendered <code>.pdf</code> or <code>.html</code> file.</p></li>
+<li><p>A statement on your use of generative AI. State exactly what you used it for, or state that you did not use it.</p></li>
+<li><p>A references section at the end, written with BibTeX, with DOI or URL links.</p></li>
+</ul>
+<p>At the <a href="../../../pages/2027/project/synthesis.html">next checkpoint</a>, you will reuse this vignette in your package, replacing <code>source()</code> with <code>library()</code>. You do not need to plan on rewriting it, but you should revise it in your final version based on my feedback.</p>
+</section>
+</section>
+<section id="rubric" class="level1">
+<h1>Rubric</h1>
+<p>I will mark your work directly in your GitHub repository. <strong>If any file is missing, the checkpoint is incomplete and receives a 0.</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Component</th>
+<th>Weight</th>
+<th>What we look for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Function code</td>
+<td>40%</td>
+<td>Functions work as intended, are written from scratch, and are documented</td>
+</tr>
+<tr class="even">
+<td>Testing code</td>
+<td>30%</td>
+<td>Tests are reasonable and pass</td>
+</tr>
+<tr class="odd">
+<td>Vignette</td>
+<td>30%</td>
+<td>Shows how to use the functions, includes appropriate graphs, cites sources in BibTeX, and has a generative AI statement</td>
+</tr>
+</tbody>
+</table>
+<p>Remember that you may opt out of the project without penalty only before this deadline. See the <a href="../../../pages/2027/project/project_outline.html">project outline</a> for details.</p>
+</section>
+<section id="suggested-task-order" class="level1">
+<h1>Suggested Task Order</h1>
+<ol type="1">
+<li><p>Implement your functions.</p></li>
+<li><p>Check the results by hand (e.g., compare the mean and SD, or a histogram against the true density).</p></li>
+<li><p>Write tests with <code>testthat</code>.</p></li>
+<li><p>Add <code>roxygen2</code> comments to each function.</p></li>
+<li><p>Draft your vignette and render it.</p></li>
+<li><p>Add your BibTeX references and generative AI statement.</p></li>
+</ol>
+</section>
+<section id="project-example" class="level1">
+<h1>Project Example</h1>
+<p>You can find an example with all of the file components <a href="https://github.com/annahuynhly/sta380package.example/tree/main/submissions/2027/BasicImplementation">here</a>.</p>
+</section>
+<section id="video-tutorials" class="level1">
+<h1>Video Tutorials</h1>
+<p>Statistics students are not often taught how to write tests and documentation, so these short videos may help.</p>
+<p><strong>Note:</strong> the videos use <code>devtools::test()</code> and <code>devtools::document()</code>, which only work once you have built a package. You do not need them for this checkpoint.</p>
+<section id="video-for-testthat" class="level3">
+<h3 class="anchored" data-anchor-id="video-for-testthat">Video for <code>testthat</code></h3>
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/3uruq6c6JAs" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+</section>
+<section id="video-for-roxygen2-comments" class="level3">
+<h3 class="anchored" data-anchor-id="video-for-roxygen2-comments">Video for <code>roxygen2</code> Comments</h3>
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/4XkbfsCgeqo" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      // TODO in 1.5, we should make sure this works without a callout special case
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

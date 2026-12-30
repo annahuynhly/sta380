@@ -1,0 +1,97 @@
+---
+title: "Peer Review"
+format: html
+editor: visual
+---
+
+**Due date:** April 8, 2027 at 11:59pm
+
+**Weight:** 2%
+
+For this checkpoint, you will rate each of your teammates' contributions to the project. This mark is individual, and your ratings are confidential. Only the teaching team and I see them.
+
+**You must submit a peer review to receive a mark.** If you do not, you receive 0, regardless of how your teammates rated you.
+
+# Submission Requirements
+
+1.  Download [`PeerEval_Template.xlsx`](PeerEval_Template.xlsx).
+
+2.  Fill in the yellow cells with one row per teammate, **excluding yourself**. A group of four produces three rows.
+
+3.  Name your file `GROUPNAME_UTORID.xlsx`, using your group name and your own UTORid.
+
+4.  Submit the .xlsx sheet on **Quercus**.
+
+**Do not commit your peer review to GitHub**, since your teammates can see it there. Do not add, delete, rename, or reorder any columns.
+
+| Column | Entry |
+|------------------------------------|------------------------------------|
+| `Group` | Your group name |
+| `Rater_ID`, `Rater_Name` | Your UTORid and full name (as on Quercus), the same on every row |
+| `Teammate_ID`, `Teammate_Name` | Your teammate's UTORid and full name |
+| `Contribution`, `Reliability`, `Communication`, `Problem_Solving` | A whole number from 1 to 5 in each |
+| `Comment` | Optional |
+
+Comments help us understand very high or very low ratings and resolve disputes. Keep them factual and respectful.
+
+## Example
+
+Anna Ly (`lyanna2`) is in Group 3 with three teammates. She submits the following rows in a file named `Group3_lyanna2.xlsx`.
+
+| Group | Rater_ID | Rater_Name | Teammate_ID | Teammate_Name | Contribution | Reliability | Communication | Problem_Solving | Comment |
+|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
+| Group 3 | lyanna2 | Anna Ly | temblaya | Alex Tremblay | 4 | 5 | 4 | 4 |  |
+| Group 3 | lyanna2 | Anna Ly | nairp | Priya Nair | 5 | 5 | 5 | 5 | Did everything! |
+| Group 3 | lyanna2 | Anna Ly | leej12 | Jordan Lee | 2 | 2 | 3 | 3 |  |
+
+# Rating Scale
+
+Use the same standard for every teammate, and rate the work you observed.
+
+| Rating | Meaning                      |
+|--------|------------------------------|
+| 5      | Meets expectations           |
+| 4      | Usually meets expectations   |
+| 3      | Sometimes meets expectations |
+| 2      | Rarely meets expectations    |
+| 1      | Never meets expectations     |
+
+| Criterion | What it covers |
+|------------------------------------|------------------------------------|
+| Contribution | Did a fair share of the work and produced work of good quality |
+| Reliability | Met deadlines, attended meetings, and came prepared |
+| Communication | Responded promptly, listened to others, and shared information |
+| Problem solving | Helped resolve difficulties and keep the project on track |
+
+# Mark Calculation
+
+Each teammate's four ratings of you are averaged into one score. Your **average rating** is the mean of these scores, out of 5.
+
+$$\text{Peer review mark} = 2\% \times \frac{\text{average rating}}{5}$$
+
+## Low Ratings
+
+If your average rating is 2.5 or below, I will review your contributions on GitHub, including commits, pull requests, issues, and code review. I will also consider your teammates' comments and any other evidence of work you wish to share (e.g., writing, testing, or design). The nature and quality of your work matter more than the number of commits.
+
+A low rating alone does not reduce your project mark. If the review shows that you contributed far less than your teammates, I may reduce your individual project mark. You will first see the evidence and have a chance to respond.
+
+# Penalties
+
+A script grades these files, so please follow the format exactly. Penalties are percentages of your peer review mark, they add together, and your mark cannot fall below zero.
+
+| Issue | Penalty |
+|------------------------------------|------------------------------------|
+| Late submission | 10% per hour or part thereof |
+| Incomplete row (blank or invalid rating, or missing teammate) | 10% per row |
+| `Rater_ID` or `Rater_Name` missing, incorrect, someone else's, or in the wrong column | 25%, applied once |
+| Wrong file format (e.g., `.pdf` or `.csv`) | 25%, applied once |
+
+For example, if you submit 30 minutes late with one incomplete row, you lose 20% and receive 2% × 0.80 = 1.6%.
+
+- If you miss the deadline, email your file to me instead of submitting on Quercus. The late penalty still applies.
+
+- Incomplete rows are excluded, so that teammate is rated by one fewer person.
+
+# Academic Integrity
+
+Do not discuss or compare ratings with your teammates, or pressure anyone to change theirs. Submitting the same file under multiple names, copying another student's ratings, or filling in a form for someone else is an academic integrity matter and may be referred accordingly.

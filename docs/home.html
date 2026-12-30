@@ -107,50 +107,79 @@ ul.task-list li input[type="checkbox"] {
   </li>  
     </ul>
   </li>
-  <li class="nav-item">
-    <a class="nav-link" href="./pages/agenda.html"> 
-<span class="menu-text">Agenda</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-agenda" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Agenda</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-agenda">    
+        <li>
+    <a class="dropdown-item" href="./pages/2027/agenda.html">
+ <span class="dropdown-text">2027</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./pages/lectures.html"> 
-<span class="menu-text">Lectures</span></a>
+        <li>
+    <a class="dropdown-item" href="./pages/2026/agenda.html">
+ <span class="dropdown-text">2026</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./pages/tutorial.html"> 
-<span class="menu-text">Tutorials</span></a>
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-lectures" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Lectures</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-lectures">    
+        <li>
+    <a class="dropdown-item" href="./pages/2027/lectures.html">
+ <span class="dropdown-text">2027</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./pages/2026/lectures.html">
+ <span class="dropdown-text">2026</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-tutorials" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Tutorials</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-tutorials">    
+        <li>
+    <a class="dropdown-item" href="./pages/2027/tutorial.html">
+ <span class="dropdown-text">2027</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pages/2026/tutorial.html">
+ <span class="dropdown-text">2026</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-project" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Project</span>
     </a>
     <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-project">    
         <li>
-    <a class="dropdown-item" href="./pages/project/project_outline.html">
- <span class="dropdown-text">Project Overview</span></a>
+    <a class="dropdown-item" href="./pages/2027/project/project_outline.html">
+ <span class="dropdown-text">Project Outline</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./pages/project/group_formation.html">
- <span class="dropdown-text">Group Formation</span></a>
+    <a class="dropdown-item" href="./pages/2027/project/group_formation.html">
+ <span class="dropdown-text">1. Group Formation</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./pages/project/proposal.html">
- <span class="dropdown-text">Proposal</span></a>
+    <a class="dropdown-item" href="./pages/2027/project/proposal.html">
+ <span class="dropdown-text">2. Proposal</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./pages/project/basic_imp.html">
- <span class="dropdown-text">Basic Implementation Check</span></a>
+    <a class="dropdown-item" href="./pages/2027/project/implementation.html">
+ <span class="dropdown-text">3. Implementations</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./pages/project/package_comp.html">
- <span class="dropdown-text">Package Compiling</span></a>
+    <a class="dropdown-item" href="./pages/2027/project/synthesis.html">
+ <span class="dropdown-text">4. Synthesis and Website</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./pages/project/website.html">
- <span class="dropdown-text">Website Prototype</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./pages/project/final_website.html">
- <span class="dropdown-text">Final Implementation</span></a>
+    <a class="dropdown-item" href="./pages/2027/project/peer_review.html">
+ <span class="dropdown-text">5. Peer Review</span></a>
   </li>  
     </ul>
   </li>
@@ -166,6 +195,10 @@ ul.task-list li input[type="checkbox"] {
         <li>
     <a class="dropdown-item" href="./pages/other/reading.html">
  <span class="dropdown-text">Research Information</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./pages/other/project_examples_2026.html">
+ <span class="dropdown-text">2026 Project Examples</span></a>
   </li>  
     </ul>
   </li>
@@ -205,19 +238,15 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Welcome to the Winter 2026 STA380H5 site!</p>
+<p>Welcome to the Winter 2027 STA380H5 site!</p>
 <p>Most of the notes will be posted on this website instead of Quercus/Canvas. <a href="https://www.argmin.net/p/machine-learning-evaluation-a-syllabus">Ben Recht said it best</a>:</p>
 <p><em>“Using Canvas means that course content lives behind an obnoxious campus IT firewall.”</em></p>
-<p>While you’re here, please browse some amazing final course projects made by students this semester.</p>
-<p><a href="http://valeriepan-mc-simulation-of-hypothesis-test-for-binomial-prop.share.connect.posit.cloud/">Project: Monte Carlo Simulation of a Hypothesis Test of Binomially Distributed Samples</a> by Junyi Hou, Siling Cheng, Feiyang Xue, Tianhong Shen, and Valerie Pan.</p>
-<p><a href="https://019cea29-16b6-3560-2cce-56feb47d4a51.share.connect.posit.cloud/">Project: Monte Carlo Study of the Bias–Variance Tradeoff in Regression Models</a> by Jizheng Huang, Kai Rui Zhu, Tianchen Xu, and Victor Jiang.</p>
-<p><a href="https://huangjeffrey-varmcproject.share.connect.posit.cloud/">Project: VaR calculator for Stock Portfolio through Monte Carlo and Geometric Brownian Motion</a> by Jeffrey Huang and Sun Jia Wei.</p>
-<p><a href="https://019ceda7-9826-0311-2916-aa63adbe0a29.share.connect.posit.cloud/">Project: Computing Empirical and Theoretical Autocorrelation of Time Series Models</a> by Devesh Aggarwal, Daniel Cowley, Esteban Gonzalez, Arnav Nagzirkar, Khushal Patel, and Sohaib Sajid.</p>
-<p><a href="https://janice-chen-123-sta380-yesoryes.share.connect.posit.cloud/">Project: Monte Carlo Study of the Bias–Variance Tradeoff in k-NN</a> by Jiachen Chen, Jintong Li, Yuxi Ren, and Yiwen Zhao.</p>
-<p><a href="https://019cdad2-2f45-f983-9e14-f224101426c2.share.connect.posit.cloud/">Project: Bootstrap Estimate of Boston Housing Data</a> by Jiawei Cao, Clara Huang, Qi Wang, and Jimmy Yang Yang.</p>
-<p><a href="https://019d0430-b246-4443-c144-9437cec4e883.share.connect.posit.cloud/">Project: Time Series Model Fitting and Diagnostic Checks</a> by Amin Amir, Kevaan Chirag Buch, Eshan Hussain, Kevin Joseph, and Will Wang.</p>
-<p><a href="https://019ce7dc-2681-ee8a-3671-e8ce9095563c.share.connect.posit.cloud/">Project: Bootstrap Estimate of Reaction Time using the Nintendo Wii Balance Board</a> by Tristan Copplestone and Jacob Gipp.</p>
-<p>Brief disclaimer: groups had a minimum of 4 students. Some final group sizes are smaller as some students opted out of the project in the middle of the course.</p>
+<p>Other reasons for having our own website instead of Quercus:</p>
+<ul>
+<li><p>You can access this content easily after you graduate.</p></li>
+<li><p>You can access this website <a href="https://en.wikipedia.org/wiki/2026_Canvas_data_breach">while Canvas is hacked</a>, meaning you have no excuse to not study for term tests or complete your assignments.</p></li>
+<li><p>You can access the content even if you’re not a student. I personally love observing other course websites to see what’s being taught!</p></li>
+</ul>
 
 
 

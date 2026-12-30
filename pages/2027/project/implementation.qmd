@@ -1,0 +1,135 @@
+---
+title: "Function, Test, and Vignette Implementations"
+format: html
+editor: visual
+---
+
+**Due date:** March 24, 2027 at 11:59pm
+
+**Weight:** 4%
+
+For this checkpoint, you will submit the core code for your R package. See the [project outline](project_outline.qmd) for the requirements of your topic.
+
+The purpose is to show that you can
+
+- **Write functions for your chosen topic.**
+
+  - If you need help writing functions, see [Chapter 7 of An Introduction to R](https://intro2r.com/prog_r.html). The [R Inferno](https://www.burns-stat.com/pages/Tutor/R_inferno.pdf) covers common problems in R code.
+
+- **Verify that your functions work by writing tests.**
+
+  - We will use the `testthat` package. See [Chapter 13 of R Packages](https://r-pkgs.org/testing-basics.html).
+
+- **Write documentation and a vignette.**
+
+  - Write documentation as [`roxygen2`](https://roxygen2.r-lib.org/articles/roxygen2.html) comments above each function. [Chapter 16 of R Packages](https://r-pkgs.org/man.html) explains this in detail.
+
+  - Write your vignette in R Markdown (`.Rmd`). See [Chapter 17 of R Packages](https://r-pkgs.org/vignettes.html).
+
+  - You may use Quarto (`.qmd`) if you prefer, but I recommend R Markdown because I (personally) have had more issues with Quarto vignettes. If you choose Quarto, you are responsible for making it work with your package.
+
+You **do not** need to create an R package yet. That is part of the next checkpoint.
+
+# Write Your Algorithms from Scratch
+
+The main goal of this project is to show that you understand how your method works. **Write your algorithms yourself using base R, and avoid external packages.** Here, "base R" means the packages that come with R, such as `base`, `stats`, and `graphics`.
+
+Base R already implements some of these methods. Do not call those functions to do the work of your algorithm. The table below shows what is permitted for each type of topic.
+
+| If your topic is | You may use | Write yourself |
+|------------------------|------------------------|------------------------|
+| Inverse-transform or acceptance-rejection | `runif()`, and draws from your proposal distribution | The sampler for your target distribution (e.g., do not return `rexp()` output) |
+| Convolution or mixture methods | Random draws for the components | The step that combines the components |
+| Monte Carlo inference | Random draws for your data, and quantile functions for critical values | The test statistic, estimators, loss functions, and simulation loop (e.g., do not call `t.test()`) |
+| Resampling methods | `sample()`, `mean()`, `var()`, `quantile()` | The resampling procedure and test statistic (e.g., do not use the `boot` package or `ks.test()`) |
+
+You may use built-in functions to **check** your results. For example, your tests can compare your test statistic to the one from `t.test()`, or your simulated values to the theoretical mean and variance.
+
+You may use `testthat` for tests, `knitr` and `rmarkdown` (or `quarto`) for your vignette, and `ggplot2` for graphs. If you think your algorithm needs another package, ask me first.
+
+# Submission Requirements
+
+Submit the following to your group's GitHub repository.
+
+### 1. Function Code
+
+- An `.R` file containing all functions for your project.
+
+- `roxygen2` comments above each function.
+
+### 2. Testing Code
+
+- A separate `.R` file with all of your tests, written using `testthat`.
+
+- Since you do not have a package yet, load your functions and then run the test file. Change the file names to match yours.
+
+``` r
+source("functions.R")
+testthat::test_file("tests.R")
+```
+
+- Simulation results change from run to run. Use `set.seed()` and allow a reasonable tolerance when comparing numbers.
+
+### 3. Vignette
+
+- An `.Rmd` file (or `.qmd`, see above) that
+
+  - Explains your statistical concept,
+
+  - Shows how to use your functions,
+
+  - Includes some assumption checks (e.g., a histogram or Q--Q plot of your simulated values), and
+
+  - Features your graphs.
+
+- A rendered `.pdf` or `.html` file.
+
+- A statement on your use of generative AI. State exactly what you used it for, or state that you did not use it.
+
+- A references section at the end, written with BibTeX, with DOI or URL links.
+
+At the [next checkpoint](synthesis.qmd), you will reuse this vignette in your package, replacing `source()` with `library()`. You do not need to plan on rewriting it, but you should revise it in your final version based on my feedback.
+
+# Rubric
+
+I will mark your work directly in your GitHub repository. **If any file is missing, the checkpoint is incomplete and receives a 0.**
+
+| Component | Weight | What we look for |
+|------------------------|------------------------|------------------------|
+| Function code | 40% | Functions work as intended, are written from scratch, and are documented |
+| Testing code | 30% | Tests are reasonable and pass |
+| Vignette | 30% | Shows how to use the functions, includes appropriate graphs, cites sources in BibTeX, and has a generative AI statement |
+
+Remember that you may opt out of the project without penalty only before this deadline. See the [project outline](project_outline.qmd) for details.
+
+# Suggested Task Order
+
+1.  Implement your functions.
+
+2.  Check the results by hand (e.g., compare the mean and SD, or a histogram against the true density).
+
+3.  Write tests with `testthat`.
+
+4.  Add `roxygen2` comments to each function.
+
+5.  Draft your vignette and render it.
+
+6.  Add your BibTeX references and generative AI statement.
+
+# Project Example
+
+You can find an example with all of the file components [here](https://github.com/annahuynhly/sta380package.example/tree/main/submissions/2027/BasicImplementation).
+
+# Video Tutorials
+
+Statistics students are not often taught how to write tests and documentation, so these short videos may help.
+
+**Note:** the videos use `devtools::test()` and `devtools::document()`, which only work once you have built a package. You do not need them for this checkpoint.
+
+### Video for `testthat`
+
+{{< video https://youtu.be/3uruq6c6JAs >}}
+
+### Video for `roxygen2` Comments
+
+{{< video https://youtu.be/4XkbfsCgeqo >}}

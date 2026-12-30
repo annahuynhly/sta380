@@ -1,0 +1,99 @@
+---
+title: "Lectures (2027)"
+format: html
+editor: visual
+---
+
+Solutions to lecture notes will be posted upon completion of a section. Recordings may be uploaded on Quercus but no promises (in case a file gets corrupted, quality is poor, etc.)
+
+# Unit 1: Generating Random Variables
+
+Lecture Notes
+
+Lecture Notes (Solution Version)
+
+R Codes
+
+Additional notes / recommended practice: TBD
+
+------------------------------------------------------------------------
+
+# Unit 2: Monte Carlo Integration
+
+Lecture Notes
+
+Lecture Notes (Solution Version)
+
+R Codes
+
+Additional notes / recommended practice: TBD
+
+------------------------------------------------------------------------
+
+# Unit 3: Monte Carlo Methods in Inference
+
+Lecture Notes
+
+Lecture Notes (Solution Version)
+
+R Codes
+
+Additional notes / recommended practice: TBD
+
+------------------------------------------------------------------------
+
+# Unit 4: Resampling Techniques (includes Permutation Tests)
+
+Lecture Notes
+
+Lecture Notes (Solution Version)
+
+R Codes
+
+Additional notes / recommended practice: TBD
+
+------------------------------------------------------------------------
+
+# Unit 5: Probability Density Estimation
+
+Lecture Notes
+
+Lecture Notes (Solution Version)
+
+R Codes
+
+Additional notes / recommended practice: TBD
+
+------------------------------------------------------------------------
+
+# Unit 6: Optimization
+
+Lecture Notes
+
+Lecture Notes (Solution Version)
+
+R Codes
+
+Additional notes / recommended practice: TBD
+
+------------------------------------------------------------------------
+
+# Unit 7: Markov Chain Monte Carlo (MCMC)
+
+Lecture Notes
+
+Lecture Notes (Solution Version)
+
+R Codes
+
+Additional notes / recommended practice: TBD
+
+------------------------------------------------------------------------
+
+# Final Exam Review
+
+Lecture Notes
+
+Lecture Notes (Solution Version)
+
+R Codes

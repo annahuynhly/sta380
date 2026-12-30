@@ -1,0 +1,122 @@
+---
+title: "Group Formation"
+format: html
+editor: visual
+---
+
+**Due date:** February 24, 2027 at 11:59pm
+
+For this checkpoint, you will form a group, create a GitHub repository, and choose a project topic. See the [project outline](project_outline.qmd) for the topic list and project requirements.
+
+This checkpoint carries no marks, but you must complete it to take part in the project. If you are not interested in the project, you do not need to do anything.
+
+## Submission Details
+
+You will submit two things by the due date.
+
+| What                 | Where                          | Contains            |
+|----------------------|--------------------------------|---------------------|
+| Group form (`.xlsx`) | Email to me                    | Member information  |
+| `README.md`          | Your group's GitHub repository | Project description |
+
+For privacy reasons, **do not commit the group form to GitHub**. Keep student numbers and UTORids out of your repository, including the `README.md`.
+
+### 1. Form Your Group
+
+Groups have four to six students. You are responsible for forming your own group.
+
+### 2. Set Up Your Repository
+
+- Create one GitHub repository for your group.
+
+  - You do not need GitHub Pro to create it. Students can get **GitHub Pro for free** by [verifying their enrollment](https://github.com/education/students).
+
+- Add all group members as collaborators with editing permissions.
+
+- Add my GitHub account ([annahuynhly](https://github.com/annahuynhly)) as a collaborator with editing permissions.
+
+If you have not used GitHub before, start with the [official documentation](https://docs.github.com/en/get-started). It does not cover how to use Git with RStudio, so the video below shows how I would set up the project. You can skip it if you already have plenty of GitHub experience.
+
+{{< video https://youtu.be/eKq9392UaTM >}}
+
+If you are still stuck, visit my office hours.
+
+### 3. Write Your README
+
+Commit a `README.md` file to the top level of your repository. It should describe your proposed project using the template below. Do not include private information (such as student numbers or UTORids.)
+
+The main goal of this checkpoint is to show that you can commit and push to GitHub. Your README is a work in progress: you will add installation instructions and an example when you [build your package website](synthesis.qmd). See the [example README](https://github.com/annahuynhly/sta380package.example/blob/main/submissions/2027/GroupFormation/README_example.md).
+
+``` markdown
+# Project title
+
+## Topic
+The topic number and name from the project outline, or "Original idea".
+
+## Description
+One or two paragraphs on the statistical concept, the distributions,
+tests, estimators, or dataset you plan to use, and what your package
+will do.
+
+## Backup topics
+Two other topics you would be happy to work on, with one sentence each.
+
+## Credit
+The members of your group, with their GitHub usernames.
+```
+
+No two projects can be identical, so check the list of taken topics pinned on Piazza before you choose. Original ideas need my approval.
+
+Your plans can change as you work on the proposal. The description only needs enough detail for me to approve your topic.
+
+### 4. Email the Group Form
+
+Download the [group form .xlsx template](https://github.com/annahuynhly/sta380package.example/tree/main/submissions/2027/GroupFormation) and fill in the following for each member.
+
+- Name
+
+- UTORid
+
+- Student number
+
+- GitHub username
+
+Once your `README.md` is committed and all members have access to the repository, one member should email the completed form to me. Please
+
+- Use the subject line "STA380 Group Formation".
+
+- CC all group members.
+
+- Include the link to your repository and attach the .xlsx file.
+
+I will reply by email to confirm repository access and topic approval.
+
+## Future Submissions
+
+- You will submit all later checkpoints and project files directly to your GitHub repository. No other uploads are needed, except for the [peer review](peer_review.qmd), which you submit individually on Quercus.
+
+- After each deadline, I will check the repository for
+
+  - The latest submission date, and
+
+  - All files uploaded before the deadline.
+
+## File Naming and Folder Organization
+
+- There is no strict naming convention, but please use clear and descriptive names. For example, use `proposal.pdf` instead of `simulation_assignment428492873.pdf`.
+
+- Your repository will become the base of your R package, so organize your folders accordingly. See the [example repository](https://github.com/annahuynhly/sta380package.example) for the folder structure.
+
+## Feedback
+
+I will give feedback directly in your group's repository.
+
+## Group Fairness
+
+- This is group work, and every member is expected to contribute.
+
+- All members should be comfortable using Git. **Do not let other group members submit work on your behalf.**
+
+- The proposal has an optional section on group responsibilities. See the proposal page for details.
+
+- **You will likely run into merge conflicts when working with others.** Many online tutorials can help you resolve them.

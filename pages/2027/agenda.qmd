@@ -1,0 +1,119 @@
+---
+title: "Agenda (2027)"
+format: html
+editor: visual
+---
+
+Plans may change. This includes what we have completed week by week.
+
+*Template: replace every `TBD` below.*
+
+## Week 1
+
+**Lecture (January 13):** Generating Random Variables (Inverse Transform)
+
+**Tutorial (January 13):** TBD
+
+## Week 2
+
+**Lecture (January 20):** Generating Random Variables
+
+**Tutorial (January 20):** TBD
+
+## Week 3
+
+**Lecture (January 27):** Monte Carlo Integration
+
+**Tutorial (January 27):** TBD
+
+## Week 4
+
+**Lecture (February 3):** Monte Carlo Integration
+
+**Tutorial (February 3):** Practice questions for Term Test 1
+
+Deadlines:
+
+- Assignment 1 is due on Wednesday February 3 (11:59pm).
+
+## Week 5
+
+**Lecture (February 10):** TERM TEST 1
+
+**Tutorial (February 10):** TBD
+
+## Week 6
+
+READING WEEK! ENJOY YOUR HOLIDAY!
+
+## Week 7
+
+**Lecture (February 24):** Monte Carlo Integration
+
+**Tutorial (February 24):** TBD
+
+Deadlines:
+
+- Group formation is due on Wednesday February 24 (11:59pm).
+
+## Week 8
+
+**Lecture (March 3):** Monte Carlo Methods in Inference
+
+**Tutorial (March 3):** Practice questions for Term Test 2
+
+Deadlines:
+
+- Proposal is due on Wednesday March 3 (11:59pm).
+
+- Assignment 2 is due on Friday March 5 (11:59pm).
+
+## Week 9
+
+**Lecture (March 10):** TERM TEST 2
+
+**Tutorial (March 10):** TBD
+
+## Week 10
+
+**Lecture (March 17):** Re-sampling Techniques
+
+**Tutorial (March 17):** TBD
+
+## Week 11
+
+**Lecture (March 24):** Probability Density Estimation / Optimization
+
+**Tutorial (March 24):** TBD
+
+Deadlines:
+
+- Function, test, and vignette implementations are due on Wednesday March 24 (11:59pm).
+
+## Week 12
+
+**Lecture (March 31):** Optimization
+
+**Tutorial (March 31):** TBD
+
+Deadlines:
+
+- Assignment 3 is due on Wednesday March 31 (11:59pm).
+
+## Week 13
+
+**Lecture (April 7):** Optimization (EM Algorithm)
+
+**Tutorial (April 7):** TBD
+
+Deadlines:
+
+- Package synthesis and `pkgdown` website is due on Wednesday April 7 (11:59pm).
+
+- Peer review is due on Thursday April 8 (11:59pm).
+
+## Week 14
+
+**Lecture (April 14):** Markov Chain Monte Carlo (MCMC)
+
+**Tutorial (April 14):** Final Exam Review

@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
+    - "!pages/2026/project/"
 
 website:
   title: "STA380 Course Webpage"
@@ -14,34 +17,46 @@ website:
           text: "Course Outline"
         - href: pages/coursefor.qmd
           text: "Who This Course is For"
-      - href: pages/agenda.qmd
-        text: "Agenda"
-      - href: pages/lectures.qmd
-        text: "Lectures"
-      - href: pages/tutorial.qmd
-        text: "Tutorials"
+      - text: "Agenda"
+        menu:
+        - href: pages/2027/agenda.qmd
+          text: "2027"
+        - href: pages/2026/agenda.qmd
+          text: "2026"
+      - text: "Lectures"
+        menu:
+        - href: pages/2027/lectures.qmd
+          text: "2027"
+        - href: pages/2026/lectures.qmd
+          text: "2026"
+      - text: "Tutorials"
+        menu:
+        - href: pages/2027/tutorial.qmd
+          text: "2027"
+        - href: pages/2026/tutorial.qmd
+          text: "2026"
       - text: "Project"
         menu:
-        - href: pages/project/project_outline.qmd
-          text: "Project Overview"
-        - href: pages/project/group_formation.qmd
-          text: "Group Formation"
-        - href: pages/project/proposal.qmd
-          text: "Proposal"
-        - href: pages/project/basic_imp.qmd
-          text: "Basic Implementation Check"
-        - href: pages/project/package_comp.qmd
-          text: "Package Compiling"
-        - href: pages/project/website.qmd
-          text: "Website Prototype"
-        - href: pages/project/final_website.qmd
-          text: "Final Implementation"
+        - href: pages/2027/project/project_outline.qmd
+          text: "Project Outline"
+        - href: pages/2027/project/group_formation.qmd
+          text: "1. Group Formation"
+        - href: pages/2027/project/proposal.qmd
+          text: "2. Proposal"
+        - href: pages/2027/project/implementation.qmd
+          text: "3. Implementations"
+        - href: pages/2027/project/synthesis.qmd
+          text: "4. Synthesis and Website"
+        - href: pages/2027/project/peer_review.qmd
+          text: "5. Peer Review"
       - text: "Other"
         menu: 
         - href: pages/other/ref.qmd
           text: "Reference Letters"
         - href: pages/other/reading.qmd
           text: "Research Information"
+        - href: pages/other/project_examples_2026.qmd
+          text: "2026 Project Examples"
 format:
   html:
     theme: cosmo

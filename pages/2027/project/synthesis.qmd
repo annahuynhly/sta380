@@ -1,0 +1,209 @@
+---
+title: "Package Synthesis and `pkgdown` Website"
+format: html
+editor: visual
+---
+
+**Due date:** April 7, 2027 at 11:59pm
+
+**Weight:** 3%
+
+For this checkpoint, you will turn your work from the [previous checkpoint](implementation.qmd) into a complete R package with its own website. See the [project outline](project_outline.qmd) for the requirements of your topic.
+
+By completing this checkpoint, you should be able to
+
+- Build an R package from your functions, tests, documentation, and vignette.
+
+- Handle unreasonable inputs with informative error messages.
+
+- Measure test coverage and profile your code.
+
+- Publish a package website with `pkgdown`.
+
+- Find and fix problems reported by `devtools::check()`.
+
+Building an R package involves more details than I can summarize here. The [R Packages](https://r-pkgs.org/) textbook is my favourite guide. **Start by reading Chapters 1 and 2**, then revisit the chapters referenced in the previous checkpoint. The official [Writing R Extensions](https://cran.r-project.org/doc/manuals/R-exts.html) manual is another useful reference.
+
+You may also install `usethis`, which automates most of the setup below.
+
+# Submission Requirements
+
+Your GitHub repository should be your R package, with the `DESCRIPTION` file at the top level.
+
+## 1. Package Setup
+
+- If your repository is not yet a package, run `usethis::create_package(".")` from inside it.
+
+- Package names may contain only letters, numbers, and periods, and must start with a letter.
+
+- Complete the `DESCRIPTION` file with a title, a description, all group members as authors, a license (e.g., `usethis::use_mit_license()`), and every package you depend on.
+
+- Keep files that are not part of the package, such as your earlier submissions, out of the build with `usethis::use_build_ignore()`.
+
+## 2. Function Code
+
+- Place your functions in `.R` files within the `R/` folder.
+
+- Remove any `source()` and `library()` calls from these files. Call other packages with `::` (e.g., `stats::runif()`) or import them with `roxygen2`.
+
+- Your algorithms must still be written from scratch, as described in the previous checkpoint. You should also edit them accordingly based on my feedback.
+
+## 3. Input Checks
+
+Your exported functions must now handle unreasonable inputs. At a minimum, check for
+
+- The wrong type (e.g., a character where a number belongs).
+
+- Values outside the valid range (e.g., a negative sample size or rate).
+
+- Missing values and inputs of the wrong length.
+
+Each error message should tell the user what went wrong and what you expected. For example,
+
+``` r
+if (!is.numeric(n) || length(n) != 1 || is.na(n) || n < 1 || n %% 1 != 0) {
+  stop("`n` must be a single positive integer.", call. = FALSE)
+}
+```
+
+## 4. Tests and Coverage
+
+- Place your tests in `tests/testthat/`, with file names that start with `test-`. You can set this up with `usethis::use_testthat()`.
+
+- Add tests for your input checks (e.g., with `expect_error()`).
+
+- Run `devtools::test()` to confirm that all tests pass.
+
+- Your tests should cover 100% of your code. I will check this with `covr::package_coverage()` when marking. To find the lines your tests miss, run `covr::report()`.
+
+## 5. Documentation
+
+- Every exported function needs `roxygen2` comments, including `@param`, `@return`, `@examples`, and `@export`. You should have done this from the previous checkpoint.
+
+- Run `devtools::document()` to generate the `.Rd` files in `man/` and update your `NAMESPACE`. Do not edit these files by hand.
+
+## 6. Vignette
+
+- Place your vignette in the `vignettes/` folder. `usethis::use_vignette()` creates a template with the correct header, which you can fill with your existing content.
+
+- Replace any `source()` calls with `library(yourpackagename)`.
+
+- Keep your BibTeX references and generative AI statement, and update the statement to cover this checkpoint.
+
+- Your vignette will appear under "Articles" on your website, so you do not need to commit a rendered copy.
+
+## 7. Profiling
+
+Use `profvis` to profile at least one main function, based on the examples you have from your vignette. Show the results in a website-only article (through `pkgdown`, explored later), where the interactive output appears directly on the page.
+
+1.  Create the article and add the packages it needs. This creates `vignettes/articles/profiling.Rmd`.
+
+    ``` r
+    usethis::use_article("profiling")
+    usethis::use_package("profvis", type = "Suggests")
+    usethis::use_package("pkgload", type = "Suggests")
+    ```
+
+2.  Open `vignettes/articles/profiling.Rmd` (created in the previous step), then load your package with `load_all()` instead of `library()`. Otherwise, `profvis` cannot show which lines of your code are slow.
+
+    ```` markdown
+    ```{{r}}
+    pkgload::load_all("../..")
+    ```
+
+    ```{{r}}
+    profvis::profvis({
+      # insert the examples from your vignette here
+    })
+    ```
+    ````
+
+3.  Below the output, briefly explain which lines currently take the most time or memory. If you've made any adjustments from the previous checkpoint to make these run faster, explain what you changed. Please do not default to using external packages to make these run faster.
+
+If you believe the examples run too quickly for `profvis` to record anything, then increase the input size or repeat the call in a loop.
+
+## 8. Datasets
+
+If your topic uses a dataset, you **must** include it in your package as an `.rda` file in `data/`.
+
+- `usethis::use_data_raw()` and `usethis::use_data()` set this up.
+
+- Document the dataset with `roxygen2`, including its source and license.
+
+See [Chapter 7 of R Packages](https://r-pkgs.org/data.html).
+
+## 9. `pkgdown` Website
+
+Your website must be live by the deadline and include
+
+- A home page (from your `README.md`) that describes the package and shows how to install it.
+
+- A reference page for your functions.
+
+- Your vignette and profiling discussion under "Articles".
+
+The easiest way to publish it is with GitHub Pages. The owner of your repository should run
+
+``` r
+usethis::use_pkgdown_github_pages()
+```
+
+This sets up GitHub Actions to rebuild your website whenever you push to your main branch. Preview it first with `pkgdown::build_site()`, and add the website link to your `README.md`. See [Chapter 19 of R Packages](https://r-pkgs.org/website.html).
+
+If your repository is private, the owner needs [GitHub Pro](https://github.com/education/students), which is free for students, to use GitHub Pages. Note that **the website is public even if the repository is private**.
+
+## 10. Package Check
+
+Run `devtools::check()` before you submit. Your package must have **no errors and no warnings**, and no significant notes.
+
+Notes need more judgement, since some are harmless and some point to real problems. A note is **significant** if it flags a problem in your own package, such as undocumented arguments, missing imports, undefined global variables, or invalid `DESCRIPTION` fields. A note about files outside the package, such as the one below, is usually not significant. For example, you may see
+
+```         
+❯ checking top-level files ... NOTE
+  Non-standard files/directories found at top level:
+    ‘submissions’
+```
+
+I will not penalize notes like this one. If you are unsure whether a note is significant, email me before the deadline.
+
+# Rubric
+
+I will mark your work directly in your GitHub repository. **If any file is missing, the checkpoint is incomplete and receives a 0.**
+
+| Component | Weight | What we look for |
+|------------------------|------------------------|------------------------|
+| Package check | 30% | No errors, warnings, or significant notes (15% off for each one) |
+| Function code and input checks | 15% | Functions work, and unreasonable inputs give informative errors |
+| Tests and coverage | 15% | Tests pass, cover the input checks, and reach 100% coverage |
+| Documentation and vignette | 10% | Documentation is complete, and the vignette is included in the package |
+| Profiling | 10% | A `profvis` profile with a sensible discussion |
+| `pkgdown` website | 10% | The website is live, complete, and linked in your `README.md` |
+| Generative AI statement | 10% | Updated to state what you used it for, or that you did not use it |
+
+# Suggested Task Order
+
+1.  Set up the package structure and move your files into place.
+
+2.  Run `devtools::load_all()` and `devtools::document()`.
+
+3.  Add input checks and their tests.
+
+4.  Run `devtools::test()` and `covr::package_coverage()`.
+
+5.  Update your vignette.
+
+6.  Profile your code.
+
+7.  Publish your website.
+
+8.  Run `devtools::check()` and fix any problems.
+
+Run `devtools::check()` early and often, since fixing one problem at a time is much easier.
+
+# Project Example
+
+You can find an example with all of the package file components [here](https://github.com/annahuynhly/sta380package.example/).
+
+# Video Tutorial
+
+{{< video https://youtu.be/Jvzgt_tV2YA >}}

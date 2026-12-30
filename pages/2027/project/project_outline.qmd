@@ -1,0 +1,183 @@
+---
+title: "R Package Project Outline"
+format: html
+editor: visual
+---
+
+In this project, you will develop an R package on a computational statistics topic. You may select a topic from course material or, with my approval, from more advanced material.
+
+You will work in groups of four to six students and use GitHub throughout the project. You are responsible for forming your own group without my assistance.
+
+# Learning Goals
+
+By the end of this project, you should be able to
+
+- Code and clearly present an introductory concept in computational statistics.
+
+- Demonstrate proficiency in R syntax, including vectors, subsetting, and functions.
+
+- Understand the structure of an R package and use common development packages, namely `devtools`, `testthat`, `roxygen2`, `covr`, `pkgdown`, `profvis`, `knitr`, and `markdown`.
+
+- Properly cite sources, with emphasis on BibTeX citations.
+
+- Use version control systems effectively, with a focus on GitHub.
+
+# Package Requirements
+
+Every package must include the following, regardless of topic.
+
+- Exported functions that implement your method, with input checks and informative error messages.
+
+- Documentation for every exported function, written with `roxygen2`.
+
+- Unit tests written with `testthat`, with test coverage reported using `covr`.
+
+- At least one vignette that explains the statistical concept, demonstrates your functions, and cites your sources with BibTeX.
+
+- A profile of at least one main function using `profvis`, with a short discussion of the results.
+
+- A `pkgdown` website for your package.
+
+- A package check (`devtools::check()`) that runs with no errors and no warnings.
+
+# Project Topics
+
+Below are the potential project topics. Each includes a list of the minimum requirements for your functions and vignettes. Multiple groups may choose the same general idea, but no two projects can be identical. For example, two groups may use the inverse-transform method, but each must simulate different distributions.
+
+The list of taken topics will be pinned on Piazza once the course begins.
+
+Projects fall into three categories: standard, advanced, and original.
+
+- Topics marked (Advanced) qualify for a +0.5 mark bonus on the project grade, unless otherwise stated.
+
+- Original ideas that I approve that are not listed here qualify for a +1 mark bonus on the project grade.
+
+The project has a maximum score of 10/10. For instance, if a project would otherwise earn 9.5/10, a bonus raises the mark to 10/10 and no further.
+
+For original ideas, I will provide a clear set of evaluation criteria after approving the topic.
+
+## Project Theme 1: Random Variable Generation
+
+**1. Inverse-Transform Method**
+
+- Write functions that simulate from at least two distributions (these will appear in your project title and distinguish your work from other groups).
+
+- Provide a function that plots a histogram of the simulated values against the true density.
+
+- Provide a function that returns a table comparing the simulated mean and variance to their theoretical values.
+
+**2. Acceptance-Rejection Method**
+
+- Follow the same requirements as in Topic 1.
+
+**3. Convolution Methods**
+
+- Follow the same requirements as in Topic 1, adjusted for one distribution.
+
+- Choose a distribution with well-known results (e.g., the sum of squared i.i.d. standard normal variables follows a chi-square distribution, and the sum of i.i.d. exponential variables follows a gamma distribution).
+
+**4. Mixture Methods**
+
+- Apply the method to one type of mixture (e.g., mixtures of normal or gamma distributions).
+
+- Ensure your functions support mixtures of various sizes, including mixtures with at least five components.
+
+- Provide a function that plots a density histogram of the simulated values. You do not need to compare it to the true density.
+
+- Provide a function that returns the simulated mean and variance. You do not need to compare these to theoretical values.
+
+## Project Theme 2: Monte Carlo Inference
+
+**5. (Advanced) Monte Carlo Simulation of a Hypothesis Test**
+
+- Select a specific hypothesis test and a distribution for the data.
+
+- Write functions that estimate the Type I error rate, Type II error rate, and power of the test.
+
+- Include a relevant visualization. For example, graph the distribution of $p$-values with a vertical line at the significance level alpha.
+
+**6. (Advanced) Monte Carlo Simulation with Alternative Loss Functions**
+
+- Choose a loss function other than mean squared error (MSE), such as mean absolute error, Huber loss, or Log-Cosh loss.
+
+- Compare the results under your chosen loss function to those under MSE.
+
+- Compare at least two estimators (e.g., the sample mean and sample median).
+
+**7. (Advanced) Monte Carlo Analysis of Estimator Performance**
+
+- Evaluate estimators using a criterion other than a loss function, such as the Pitman closeness criterion.
+
+- Compare at least two estimators.
+
+## Project Theme 3: Resampling Methods
+
+**8. (Advanced) Bootstrap Confidence Interval**
+
+- Select a dataset from a published research article and cite the source. Suitable repositories include Data Dryad and Zenodo. Include the dataset in your package, provided its license allows it, and document it.
+
+- Write a function that constructs a bootstrap confidence interval for your chosen statistic.
+
+- Include a visualization, such as a histogram with vertical dotted lines at the interval endpoints.
+
+**9. (Advanced, +1) Permutation Test**
+
+- Select and include a dataset as in Topic 8. It must contain **two distinct groups** suitable for a two-sample comparison.
+
+- Choose the test statistic for your permutation procedure (e.g., mean difference, Kolmogorov-Smirnov statistic, or Cramér-von Mises statistic).
+
+- Write a function that performs the test and reports the **p-value**. State clearly whether you **reject** or **fail to reject** the null hypothesis.
+
+- Include a visualization of the permutation distribution of the test statistic, with a vertical line at the observed value.
+
+# Checkpoints and Due Dates
+
+| Checkpoint | Weight | Due date |
+|--------------------------------|------------------|----------------------|
+| 1\. Group formation | 0% | February 24, 2027 at 11:59pm |
+| 2\. Proposal | 1% | March 3, 2027 at 11:59pm |
+| 3\. Function, test, and vignette implementations | 4% | March 24, 2027 at 11:59pm |
+| 4\. Package synthesis and `pkgdown` website | 3% | April 7, 2027 at 11:59pm |
+| 5\. Peer review | 2% | April 8, 2027 at 11:59pm |
+
+You will submit each checkpoint on GitHub. More detailed instructions will be posted on the course webpage.
+
+Project deadlines fall after the first term test so that you have a better sense of the assessments before committing to the project. You can complete many tasks earlier in the term. If you choose to work ahead and submit early, notify me by email.
+
+# Opting Out
+
+If you are not interested in the project, you do not need to do anything. Your mark will be based on quizzes, term tests, and examinations instead.
+
+If you sign up for a group and later find the project too challenging or the workload too heavy, you (or your whole group) may opt out without penalty before the third checkpoint (Function, test, and vignette implementations). Your grade will then be based on quizzes, term tests, and examinations.
+
+Once you opt out, you cannot opt back in.
+
+# Permissions
+
+You may use Generative AI and LLM tools, but you must state in your project what you used them for.
+
+R development tools change over time, and LLMs sometimes suggest deprecated code. When something does not work, check the official documentation.
+
+You may also use Stack Overflow and other online coding forums, as long as you cite them.
+
+# Extensions
+
+Each checkpoint is intentionally short to support steady progress toward the final product. We recognize that external circumstances may arise.
+
+Your group may request an extension at least five days in advance, or at any time in the event of an urgent medical emergency (e.g., an accident). We will determine the length of each extension case by case.
+
+To request an extension, email me with all group members CC'd and include
+
+- The reason for the request.
+
+- Due dates for other courses that fall near the current deadline.
+
+You do not need a doctor's note for illness.
+
+# Late Submission Policy
+
+- Checkpoints are due at 11:59pm on the specified date.
+
+- A 10% penalty applies for each hour (or part thereof) past the deadline.
+
+- For example, a submission at 12:01am incurs a 10% deduction.

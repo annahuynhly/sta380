@@ -1,0 +1,140 @@
+---
+title: "Proposal"
+format: html
+editor: visual
+---
+
+**Due date:** March 3, 2027 at 11:59pm
+
+**Weight:** 1%
+
+For this checkpoint, you will describe your project in more detail. Build on the `README.md` you wrote for [group formation](group_formation.qmd), and see the [project outline](project_outline.qmd) for the requirements of your topic.
+
+You do not need to permanently commit to the details in your proposal, and your finished package may look different. The goal is to give your group a direction to work towards.
+
+# Submission Requirements
+
+Submit the following to your group's GitHub repository.
+
+- A PDF of **at most two pages**, not including references. If you are working on an original topic that I have approved, you are permitted to write at most five pages as you'd need more space to detail the project.
+
+- The file used to render the PDF (e.g., `.Rmd`, `.qmd`, or `.tex`).
+
+- A BibTeX (`.bib`) file.
+
+- Your dataset as a `.csv` file, if your topic uses one.
+
+Your proposal should include the following sections.
+
+## 1. Project Topic
+
+State the topic number and name from the project outline, or "Original idea". I must have already approved your topic.
+
+## 2. Statistical Concept
+
+In your own words, briefly explain the method your package will implement. State which distributions, hypothesis test, estimators, or statistics you will use.
+
+If you are using an original topic that I have approved, this section will be longer than others. You must briefly describe the theory, purpose, and formulas your R functions will be based off of.
+
+## 3. Simulation or Dataset
+
+State whether your project uses pure simulation or a dataset.
+
+If you use a dataset,
+
+- It must come from a published research article. [Data Dryad](https://datadryad.org/) and [Zenodo](https://zenodo.org/) are good places to look.
+
+- Cite the source, state its license, and briefly describe the variables you will use.
+
+- If your group cannot decide on a dataset, I may assign one, which you must use.
+
+## 4. Planned Functions
+
+List the main functions your package will export. For each one, describe
+
+- What it does.
+
+- Its arguments.
+
+- What it returns (e.g., a numeric vector, a data frame, or a plot).
+
+Your functions must cover the minimum requirements for your topic. Remember that you will [write your algorithms from scratch](implementation.qmd), so explain briefly the main steps of your algorithm.
+
+## 5. Checking Your Results
+
+Describe how you will check that your functions work. For example, you could compare simulated values to the theoretical mean and variance, or compare your test statistic to the one from a built-in R function.
+
+## 6. Generative AI Statement
+
+At the end of your proposal, state exactly what you used generative AI for. If you did not use it, state that you did not use it.
+
+## References
+
+- Include as many relevant references as possible.
+
+- Cite R, along with any R packages you plan to use (run `citation()` and `citation("packageName")` in R).
+
+- Every reference that is not a textbook **must** include a DOI link. If there is no DOI, provide a valid URL. If there is neither, you cannot use the source.
+
+- You may use any citation style, as long as you use it consistently.
+
+- References do not count towards the two-page limit.
+
+# Optional: Group Responsibilities
+
+You may add a section that lists each member's responsibilities for future checkpoints and names a team leader. I will review it at the end of the project alongside your Git history. It does not count towards the page limit.
+
+This section is optional, but I encourage it to help keep contributions balanced.
+
+# Rubric
+
+I will mark your work directly in your GitHub repository. **If any file is missing, the checkpoint is incomplete and receives a 0.**
+
+| Component | Weight | What we look for |
+|----|----|----|
+| Proposal content | 70% | All required sections are complete and within the page limit |
+| BibTeX citations | 20% | References are cited correctly with BibTeX, with DOI or URL links |
+| Generative AI statement | 10% | States what you used it for, or that you did not use it |
+
+# BibTeX Guide
+
+Since your references must use BibTeX, write your proposal in LaTeX, R Markdown, Quarto, or anything else that supports it. [BibTeX works well with R Markdown](https://bibtex.eu/rmarkdown/) and Quarto, and you will not have to format citations by hand.
+
+In my experience, generative AI tends to make up citations. This is how I get them easily.
+
+**1. Search for the reference on [Google Scholar](https://scholar.google.com/).**
+
+![](img/cite1.png){fig-align="center" width="499"}
+
+**2. Press "Cite" (to the left of "Cited by").**
+
+![](img/cite2.png){fig-align="center" width="425"}
+
+**3. Click "BibTeX" (at the bottom, to the left of "EndNote").**
+
+```         
+@book{voss2013introduction,
+  title={An introduction to statistical computing: a simulation-based approach},
+  author={Voss, Jochen},
+  year={2013},
+  publisher={John Wiley \& Sons}
+}
+```
+
+**4. Copy the output into your `.bib` file.**
+
+To cite a source in a sentence, use `@key`. The key in the example above is `voss2013introduction`, so you would write `@voss2013introduction`.
+
+By default, only sources cited in your text appear in the reference list. To list every entry in your `.bib` file,
+
+- In R Markdown or Quarto, add `nocite: '@*'` to the header at the top of your file.
+
+- In LaTeX, add `\nocite{*}`, as in this [example `.tex` file](https://github.com/annahuynhly/sta380package.example/blob/main/submissions/2027/Proposal/main.tex).
+
+**Alternative: Zotero**
+
+Many researchers use [Zotero](https://www.zotero.org/). It is a powerful tool, although I find it a bit finicky with articles that do not have a [DOI](https://www.doi.org/).
+
+# Project Example
+
+You can find an example proposal and its files [here](https://github.com/annahuynhly/sta380package.example/tree/main/submissions/2027/Proposal). Coloured text in the example PDF contains comments for you; it should not appear in your own proposal.
