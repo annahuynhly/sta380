@@ -173,7 +173,7 @@ I will not penalize notes like this one. If you are unsure whether a note is sig
 I will mark your work directly in your GitHub repository. **If any file is missing, the checkpoint is incomplete and receives a 0.**
 
 | Component | Weight | What we look for |
-|------------------------|------------------------|------------------------|
+|----|----|----|
 | Package check | 30% | No errors, warnings, or significant notes (15% off for each one) |
 | Function code and input checks | 15% | Functions work, and unreasonable inputs give informative errors |
 | Tests and coverage | 15% | Tests pass, cover the input checks, and reach 100% coverage |

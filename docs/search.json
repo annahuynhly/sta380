@@ -63,256 +63,88 @@
     "text": "As a sessional instructor I am not permitted to conduct reading courses and neither am I permitted to kickstart any research projects.\nYou must instead ask other full time faculty."
   },
   {
-    "objectID": "pages/2027/tutorial.html",
-    "href": "pages/2027/tutorial.html",
-    "title": "Tutorial Information (2027)",
+    "objectID": "pages/coursefor.html",
+    "href": "pages/coursefor.html",
+    "title": "Who This Course is For",
     "section": "",
-    "text": "All notes and information provided on this page are managed by the teaching assistant, TBD.\n\nTutorial 1:\nTBD\n\nTutorial 2:\nTBD\n\nTutorial 3:\nTBD\n\nTutorial 4:\nTBD\n\nTutorial 5:\nTBD\n\nTutorial 6:\nTBD\n\nTutorial 7:\nTBD\n\nTutorial 8:\nTBD\n\nTutorial 9:\nTBD\n\nTutorial 10:\nTBD\n\nTutorial 11:\nTBD\n\nTutorial 12:\nTBD"
+    "text": "TL;DR:\n\nThis course is crucial if you are planning graduate studies in statistics, especially if you do a thesis.\nIf you are only interested in doing ML and AI, this course is not needed. I recommend STA314 and STA315 instead. The CS courses, CSC311 and CSC413 are even better. However, if you need an extra statistics course for your degree, this is a better choice than time series analysis, survival analysis, etc.\nThis course has an emphasis on theoretical aspects, however, unlike previous iterations of the course (pre 2026), there is also a large coding aspect. Coding skills are applicable. The project will give you a nice project to add to a resume, and you will confidently call yourself an R coder.\nThis is not a bird course, but you also shouldn’t be annihilated, as long as you regularly keep up with the material.\n\n\n\nLong Answer\nRecently, people have been recommending students to take this course. Furthermore, the course description mentions that computational methods play a central role in modern statistics and machine learning.\nThe former is undeniably true; you will employ computational statistics techniques in your thesis.\nI genuinely think if you take the course with me, you will be prepared for the coding aspects for most graduate programs in statistics, and your thesis supervisor should be satisfied with your R background.\nThe latter, referring to the machine learning aspect, is not necessarily true. They can be useful for machine learning, but it is not directly related the same way as the other statistics courses, STA314 and STA315 are. The CS courses are especially (and even more) relevant, such as CSC311 and CSC413. You may benefit from learning elementary Monte Carlo methods, bootstrap & jackknife, and numerical optimization.\nHowever, I would not be surprised if you never directly employ these approaches. Furthermore, most numerical optimization techniques are advanced; I will just mention how to use them in R. I’ll only cover the Newton Raphson and EM algorithms in detail.\nUnlike past iterations of the course, I highly believe statistics students should know how to code. You will need this skill for a career and modern graduate studies.\nHence, the project has a heavy R coding component, and there will be a coding aspect for the examinations. Don’t be too alarmed; the test page details what I expect students to be able to write by hand!\nAs an instructor, my teaching philosophy is as follows:\n\nI strive for students to know more than me when I was at their stage of their undergraduate career.\nA course should only be as difficult as the material being taught. The tests should be a reflection of the course content. I am not fond of “gotcha!” questions or are artificially difficult due to complicated computations.\nI want students to be adequately prepared for graduate studies, and/or be a sufficient R programmer.\n\nClearly, this will not be a bird course, and I am ambitious with the material being taught. But I don’t want students to drown and be worried about their GPA. At the same time, I want you to feel confident with the course content. Hence, the pacing may feel fast but I will be super clear with expectations for the examination to help ease the stress for students.\n\n\nReason for R\nIf you are getting into the ML and AI space, most things are done in python and you don’t need R.\nHowever, this is a statistics course. Most statistics research is done in R, not python.\nR is a good programming language for statisticians; and overall has a less barrier for entry for package development. Statisticians are not trying to be engineers. We mostly want to obtain the relevant numerical analysis for our statistical models.\nAfter all, it takes significantly less setup and lines of code for to obtain statistical information for a linear model and to graph a histogram in R than python\nThere has been recent development for python libraries to perform linear mixed modelling and structural equation models. However, these are not as well known in the statistics community (and uncertain of any possible issues for models of high dimensions or a more complicated covariance structure.)\nMost people should know both. There are already a lot of computer science courses that use python, and most undergraduate courses will not focus on R programming as much as this one."
   },
   {
-    "objectID": "pages/2027/project/project_outline.html",
-    "href": "pages/2027/project/project_outline.html",
-    "title": "R Package Project Outline",
+    "objectID": "pages/2027/project/proposal.html",
+    "href": "pages/2027/project/proposal.html",
+    "title": "Proposal",
     "section": "",
-    "text": "Example: See the example R package repository on GitHub for what a finished project looks like. Each checkpoint page links to the matching folder.\nIn this project, you will develop an R package on a computational statistics topic. You may select a topic from course material or, with my approval, from more advanced material.\nYou will work in groups of four to six students and use GitHub throughout the project. You are responsible for forming your own group without my assistance."
+    "text": "Example: See the example proposal and its files on GitHub. Coloured text in the example PDF contains comments for you; it should not appear in your own proposal.\nDue date: March 3, 2027 at 11:59pm\nWeight: 1%\nFor this checkpoint, you will describe your project in more detail. Build on the README.md you wrote for group formation, and see the project outline for the requirements of your topic.\nYou do not need to permanently commit to the details in your proposal, and your finished package may look different. The goal is to give your group a direction to work towards."
   },
   {
-    "objectID": "pages/2027/project/project_outline.html#project-theme-1-random-variable-generation",
-    "href": "pages/2027/project/project_outline.html#project-theme-1-random-variable-generation",
-    "title": "R Package Project Outline",
-    "section": "Project Theme 1: Random Variable Generation",
-    "text": "Project Theme 1: Random Variable Generation\n1. Inverse-Transform Method\n\nWrite functions that simulate from at least two distributions (these will appear in your project title and distinguish your work from other groups).\nProvide a function that plots a histogram of the simulated values against the true density.\nProvide a function that returns a table comparing the simulated mean and variance to their theoretical values.\n\n2. Acceptance-Rejection Method\n\nFollow the same requirements as in Topic 1.\n\n3. Convolution Methods\n\nFollow the same requirements as in Topic 1, adjusted for one distribution.\nChoose a distribution with well-known results (e.g., the sum of squared i.i.d. standard normal variables follows a chi-square distribution, and the sum of i.i.d. exponential variables follows a gamma distribution).\n\n4. Mixture Methods\n\nApply the method to one type of mixture (e.g., mixtures of normal or gamma distributions).\nEnsure your functions support mixtures of various sizes, including mixtures with at least five components.\nProvide a function that plots a density histogram of the simulated values. You do not need to compare it to the true density.\nProvide a function that returns the simulated mean and variance. You do not need to compare these to theoretical values."
+    "objectID": "pages/2027/project/proposal.html#project-topic",
+    "href": "pages/2027/project/proposal.html#project-topic",
+    "title": "Proposal",
+    "section": "1. Project Topic",
+    "text": "1. Project Topic\nState the topic number and name from the project outline, or “Original idea”. I must have already approved your topic."
   },
   {
-    "objectID": "pages/2027/project/project_outline.html#project-theme-2-monte-carlo-inference",
-    "href": "pages/2027/project/project_outline.html#project-theme-2-monte-carlo-inference",
-    "title": "R Package Project Outline",
-    "section": "Project Theme 2: Monte Carlo Inference",
-    "text": "Project Theme 2: Monte Carlo Inference\n5. (Advanced) Monte Carlo Simulation of a Hypothesis Test\n\nSelect a specific hypothesis test and a distribution for the data.\nWrite functions that estimate the Type I error rate, Type II error rate, and power of the test.\nInclude a relevant visualization. For example, graph the distribution of \\(p\\)$p$-values with a vertical line at the significance level alpha.\n\n6. (Advanced) Monte Carlo Simulation with Alternative Loss Functions\n\nChoose a loss function other than mean squared error (MSE), such as mean absolute error, Huber loss, or Log-Cosh loss.\nCompare the results under your chosen loss function to those under MSE.\nCompare at least two estimators (e.g., the sample mean and sample median).\n\n7. (Advanced) Monte Carlo Analysis of Estimator Performance\n\nEvaluate estimators using a criterion other than a loss function, such as the Pitman closeness criterion.\nCompare at least two estimators."
+    "objectID": "pages/2027/project/proposal.html#statistical-concept",
+    "href": "pages/2027/project/proposal.html#statistical-concept",
+    "title": "Proposal",
+    "section": "2. Statistical Concept",
+    "text": "2. Statistical Concept\nIn your own words, briefly explain the method your package will implement. State which distributions, hypothesis test, estimators, or statistics you will use.\nIf you are using an original topic that I have approved, this section will be longer than others. You must briefly describe the theory, purpose, and formulas your R functions will be based off of."
   },
   {
-    "objectID": "pages/2027/project/project_outline.html#project-theme-3-resampling-methods",
-    "href": "pages/2027/project/project_outline.html#project-theme-3-resampling-methods",
-    "title": "R Package Project Outline",
-    "section": "Project Theme 3: Resampling Methods",
-    "text": "Project Theme 3: Resampling Methods\n8. (Advanced) Bootstrap Confidence Interval\n\nSelect a dataset from a published research article and cite the source. Suitable repositories include Data Dryad and Zenodo. Include the dataset in your package, provided its license allows it, and document it.\nWrite a function that constructs a bootstrap confidence interval for your chosen statistic.\nInclude a visualization, such as a histogram with vertical dotted lines at the interval endpoints.\n\n9. (Advanced, +1) Permutation Test\n\nSelect and include a dataset as in Topic 8. It must contain two distinct groups suitable for a two-sample comparison.\nChoose the test statistic for your permutation procedure (e.g., mean difference, Kolmogorov-Smirnov statistic, or Cramér-von Mises statistic).\nWrite a function that performs the test and reports the p-value. State clearly whether you reject or fail to reject the null hypothesis.\nInclude a visualization of the permutation distribution of the test statistic, with a vertical line at the observed value."
+    "objectID": "pages/2027/project/proposal.html#simulation-or-dataset",
+    "href": "pages/2027/project/proposal.html#simulation-or-dataset",
+    "title": "Proposal",
+    "section": "3. Simulation or Dataset",
+    "text": "3. Simulation or Dataset\nState whether your project uses pure simulation or a dataset.\nIf you use a dataset,\n\nIt must come from a published research article. Data Dryad and Zenodo are good places to look.\nCite the source, state its license, and briefly describe the variables you will use.\nIf your group cannot decide on a dataset, I may assign one, which you must use."
   },
   {
-    "objectID": "pages/2027/lectures.html",
-    "href": "pages/2027/lectures.html",
-    "title": "Lectures (2027)",
+    "objectID": "pages/2027/project/proposal.html#planned-functions",
+    "href": "pages/2027/project/proposal.html#planned-functions",
+    "title": "Proposal",
+    "section": "4. Planned Functions",
+    "text": "4. Planned Functions\nList the main functions your package will export. For each one, describe\n\nWhat it does.\nIts arguments.\nWhat it returns (e.g., a numeric vector, a data frame, or a plot).\n\nYour functions must cover the minimum requirements for your topic. Remember that you will write your algorithms from scratch, so explain briefly the main steps of your algorithm."
+  },
+  {
+    "objectID": "pages/2027/project/proposal.html#checking-your-results",
+    "href": "pages/2027/project/proposal.html#checking-your-results",
+    "title": "Proposal",
+    "section": "5. Checking Your Results",
+    "text": "5. Checking Your Results\nDescribe how you will check that your functions work. For example, you could compare simulated values to the theoretical mean and variance, or compare your test statistic to the one from a built-in R function."
+  },
+  {
+    "objectID": "pages/2027/project/proposal.html#generative-ai-statement",
+    "href": "pages/2027/project/proposal.html#generative-ai-statement",
+    "title": "Proposal",
+    "section": "6. Generative AI Statement",
+    "text": "6. Generative AI Statement\nAt the end of your proposal, state exactly what you used generative AI for. If you did not use it, state that you did not use it."
+  },
+  {
+    "objectID": "pages/2027/project/proposal.html#references",
+    "href": "pages/2027/project/proposal.html#references",
+    "title": "Proposal",
+    "section": "References",
+    "text": "References\n\nInclude as many relevant references as possible.\nCite R, along with any R packages you plan to use (run citation() and citation(\"packageName\") in R).\nEvery reference that is not a textbook must include a DOI link. If there is no DOI, provide a valid URL. If there is neither, you cannot use the source.\nYou may use any citation style, as long as you use it consistently.\nReferences do not count towards the two-page limit."
+  },
+  {
+    "objectID": "pages/2027/project/peer_review.html",
+    "href": "pages/2027/project/peer_review.html",
+    "title": "Peer Review",
     "section": "",
-    "text": "Solutions to lecture notes will be posted upon completion of a section. Recordings may be uploaded on Quercus but no promises (in case a file gets corrupted, quality is poor, etc.)\n\nUnit 1: Generating Random Variables\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nAdditional notes / recommended practice: TBD\n\n\n\nUnit 2: Monte Carlo Integration\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nAdditional notes / recommended practice: TBD\n\n\n\nUnit 3: Monte Carlo Methods in Inference\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nAdditional notes / recommended practice: TBD\n\n\n\nUnit 4: Resampling Techniques (includes Permutation Tests)\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nAdditional notes / recommended practice: TBD\n\n\n\nUnit 5: Probability Density Estimation\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nAdditional notes / recommended practice: TBD\n\n\n\nUnit 6: Optimization\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nAdditional notes / recommended practice: TBD\n\n\n\nUnit 7: Markov Chain Monte Carlo (MCMC)\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nAdditional notes / recommended practice: TBD\n\n\n\nFinal Exam Review\nLecture Notes\nLecture Notes (Solution Version)\nR Codes"
+    "text": "Due date: April 8, 2027 at 11:59pm\nWeight: 2%\nFor this checkpoint, you will rate each of your teammates’ contributions to the project. This mark is individual, and your ratings are confidential. Only the teaching team and I see them.\nYou must submit a peer review to receive a mark. If you do not, you receive 0, regardless of how your teammates rated you."
   },
   {
-    "objectID": "pages/2026/tutorial.html",
-    "href": "pages/2026/tutorial.html",
-    "title": "Tutorial Information (2026)",
-    "section": "",
-    "text": "All notes and information provided on this page are managed by the teaching assistant, Ting Lin.\n\nTutorial 1:\nThe first tutorial was cancelled because currently Ting is out of the country. However, the recording is on Quercus in the same location as the lecture recordings.\nTutorial 1 Notes\n\nTutorial 2:\nDue to the limited time, we were unable to cover all the questions in Tutorial 2. Please try the remaining questions on your own since this will be very helpful for the test/exam.\nTutorial 2 Notes\n\nTutorial 3:\nImportant updates:\nThere were a few typos in the solutions for Question 1. The instructor has updated them, so please refer to the latest version of Practice 3.\nDuring the tutorial, I didn’t notice the issue. By the time I realized where the typos were at the end of the tutorial, most of the students had already left. So please don’t worry if you didn’t understand the issue. I will go over this question, including the Monte Carlo estimation, next time.\nI have also updated the notes for Tutorial 3 as shown below.\nTutorial 3 Notes\n\nTutorial 4:\nThe recording of tutorial 4 has been posted on Quercus, please post your questions on piazza if needed.\nGod luck for the Term Test 1. :)\nTutorial 4 Notes\n\nTutorial 5:\nThese are the notes for Tutorial 5. I would like to clarify part (c) of Question 1 again, I mentioned that \\[g(x)=10*u_i*ln(u_i)\\] and one student asked why.\nHere is the explanation: \\[\\theta=\\int_0^{10} xln(x)dx=E[g(X)]\\] and by MC method, we rewrite it as\n\\[\\theta=10 \\int_0^{10} \\frac{1}{10}xln(x)dx = \\int_0^{10} 10*\\frac{1}{10}xln(x)dx =  E_{U(0,10)}[g(X)]=\\int g(X) * \\frac{1}{10} dx\\]\nwhich is the \\(g(X)\\) times the density of \\(Uniform(0,10)\\), \\(\\frac{1}{10}\\).\nAnd for proof question, if you used \\(E[X_i]\\) or \\(Var[X_i]\\), that is fine as well.\nTutorial 5 Notes\n\nTutorial 6:\nThe notes for Tutorial 6. :)\nTutorial 6 Notes\n\nTutorial 7:\nThe notes for Tutorial 7. Please review how to derive the MLE as well as Likelihood Ratio Test.\nTutorial 7 Notes\n\nTutorial 8:\nThe notes for Tutorial 8. I mentioned some important points for preparing for Term Test 2 today. Please make sure to review them. Good luck next week. :)\nTutorial 8 Notes\n\nThere is a small typo in question 3 part a. It should be: \\(1 - \\exp(-1/\\theta)\\)\nFor the final question, there was a typo for generating values of theta. I have fixed this in both practice tests. For the TA’s solution, assume that the code IN THE QUESTION was:\nn &lt;- 30\nalpha &lt;- 0.05\ntheta &lt;- 3 # instead of theta &lt;- 2...\nm &lt;- 10^4\n\nTutorial 9:\nThere is no handwritten notes for Tutorial 9. Here is the R script I used for the tutorial. The recording of tutorial 9 has been posted on Quercus, and when I was recording, an error popped up on my laptop, that is why there are two videos. If you have any questions, please post them on piazza if needed. Have a great weekend. :)\nTutorial 9 Notes\n\nTutorial 10:\nPlease find the handwritten notes and R script for Tutorial 10 below. ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧\nTutorial 10 Handwritten Notes\nTutorial 10 R script\n\nTutorial 11:\nPlease find the handwritten notes and R script for Tutorial 11 attached below. You may also wish to review the Newton–Raphson method from Tutorial 10 if needed. ₍^ &gt;⩊&lt; ^₎Ⳋ ✧\nTutorial 11 Handwritten Notes\nTutorial 11 R script\n\nTutorial 12:\nHere is the note from the last tutorial. Thank you so much to all the students who have consistently attended tutorials every week throughout the term. I hope you all achieve nice grades on the final exam.\nGood luck! ✧｡٩(ˊᗜˋ )و✧*｡\nTutorial 12 Notes"
+    "objectID": "pages/2027/project/peer_review.html#example",
+    "href": "pages/2027/project/peer_review.html#example",
+    "title": "Peer Review",
+    "section": "Example",
+    "text": "Example\nAnna Ly (lyanna2) is in Group 3 with three teammates. She submits the following rows in a file named Group3_lyanna2.xlsx.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nGroup\nRater_ID\nRater_Name\nTeammate_ID\nTeammate_Name\nContribution\nReliability\nCommunication\nProblem_Solving\nComment\n\n\n\n\nGroup 3\nlyanna2\nAnna Ly\ntemblaya\nAlex Tremblay\n4\n5\n4\n4\n\n\n\nGroup 3\nlyanna2\nAnna Ly\nnairp\nPriya Nair\n5\n5\n5\n5\nDid everything!\n\n\nGroup 3\nlyanna2\nAnna Ly\nleej12\nJordan Lee\n2\n2\n3\n3"
   },
   {
-    "objectID": "pages/2026/practice.html",
-    "href": "pages/2026/practice.html",
-    "title": "Practice Problems",
-    "section": "",
-    "text": "Unit 1: Generating Random Variables\nTBA…\n\n\nUnit 2: Monte Carlo Integration\nTBA…\n\n\nUnit 3: Re-sampling Techniques\nTBA…\n\n\nUnit 4: Permutation Testing\nTBA…\n\n\nUnit 5: Probability Density Function Estimation\nTBA…\n\n\nUnit 6: Optimization\nTBA…"
-  },
-  {
-    "objectID": "pages/2026/agenda.html",
-    "href": "pages/2026/agenda.html",
-    "title": "Agenda (2026)",
-    "section": "",
-    "text": "Plans may change. This includes what we have completed week by week."
-  },
-  {
-    "objectID": "pages/2026/agenda.html#week-1",
-    "href": "pages/2026/agenda.html#week-1",
-    "title": "Agenda (2026)",
-    "section": "Week 1",
-    "text": "Week 1\nLecture (January 5): Generating Random Variables (Inverse Transform)\nIn this lecture we covered all of the inverse-transform methods, although we skipped the recursive question regarding the logarithmic distribution due to time.\nLive January 5 code\nThe typo was that I used n when I should have used m when generating from the uniform distribution.\nIn the lecture I initially argued that we should be using the floor() function (for the geometric distribution question), but then in my past notes I used ceiling(). Analysing the answer a bit further, it is likely the case that we must take the ceiling() because the geometric distribution has a support that starts at 1, not 0, and thus a ceiling guarantees the value of \\(x\\)$x$ will be at least 1.\nThe first thing we proved in class is admittedly an analysis proof; I handwaved it. Since MAT337 is not a pre-requisite, you do not need to know the proof. However, you should understand how to do the rest of the proofs in this unit.\nTutorial (Cancelled; Recording Instead): Practice questions for preliminary Quiz 1\nNo assessments due, but the preliminary quiz is open. You should do it before it’s too late!"
-  },
-  {
-    "objectID": "pages/2026/agenda.html#week-2",
-    "href": "pages/2026/agenda.html#week-2",
-    "title": "Agenda (2026)",
-    "section": "Week 2",
-    "text": "Week 2\nLecture (January 12): Generating Random Variables\nLecture was relatively smooth, but there was an issue with zoom where my screen automatically stopped sharing my screen.\nWe finished unit 1!\nLive January 12 code\nTutorial (January 13): Practice questions for Quiz 2\nNo assessments due, but the preliminary quiz is open. You should do it before it’s too late!"
-  },
-  {
-    "objectID": "pages/2026/agenda.html#week-3",
-    "href": "pages/2026/agenda.html#week-3",
-    "title": "Agenda (2026)",
-    "section": "Week 3",
-    "text": "Week 3\nLecture (January 19): Monte Carlo Integration\nWe finished the material included in the first term test and the first quiz. That being said, it is highly recommended to keep following the material, as the rest of the unit is quite helpful for understanding the big picture. (Also, just a warning that test 2 is harder than test 1 due to the nature of the material.)\nTowards the end I had a typo and a student kindly corrected me after lecture ended. In lecture, I did\nvar &lt;- mean((hit - est)^2)/n^2\nwhen really, I should have done\nvar &lt;- mean((hit - est)^2)/n\nbecause the mean() accounts for the division by n once.\nEdit January 23: for some reason in my memory I recall that I misspoke “any estimator” instead of “any sample mean estimator” for the CLT… Hopefully you knew what I meant.\nLive January 19 code\nTutorial (January 20): Practice questions for Quiz 3\nDeadlines:\n\nPreliminary Quiz is due on Tuesday January 20 (11:59pm).\nQuiz 2 is due on Friday January 23 (11:59pm)."
-  },
-  {
-    "objectID": "pages/2026/agenda.html#week-4",
-    "href": "pages/2026/agenda.html#week-4",
-    "title": "Agenda (2026)",
-    "section": "Week 4",
-    "text": "Week 4\nLecture (January 26): Snow day. Lecture was cancelled.\nTutorial (January 27): Practice questions for Term Test 1\nDeadlines:\n\nQuiz 3 is due on Friday January 30 (11:59pm)."
-  },
-  {
-    "objectID": "pages/2026/agenda.html#week-5",
-    "href": "pages/2026/agenda.html#week-5",
-    "title": "Agenda (2026)",
-    "section": "Week 5",
-    "text": "Week 5\nLecture (February 2): Term Test 1\nTutorial (February 3): Question 2 and 3 from the additional Monte Carlo practice questions. (This is the second half of unit 2. It is found under quiz 3 information.) If time permits and the audience prefers, go over the solutions of the actual term test.\nDeadlines:\n\nGroup formation is due on Wednesday February 4 (11:59pm)."
-  },
-  {
-    "objectID": "pages/2026/agenda.html#week-6",
-    "href": "pages/2026/agenda.html#week-6",
-    "title": "Agenda (2026)",
-    "section": "Week 6",
-    "text": "Week 6\nLecture (February 9): Monte Carlo Integration\nLive February 9 code\nI mentioned about how there is no variance-bias tradeoff. While this is not related to the course material, you should care about this and read about it here.\nTutorial (February 10): Complete the rest of the additional Monte Carlo practice questions.\nDeadlines:\n\nProposal is due on Wednesday February 11 (11:59pm)."
-  },
-  {
-    "objectID": "pages/2026/agenda.html#week-7",
-    "href": "pages/2026/agenda.html#week-7",
-    "title": "Agenda (2026)",
-    "section": "Week 7",
-    "text": "Week 7\nREADING WEEK! ENJOY YOUR HOLIDAY!"
-  },
-  {
-    "objectID": "pages/2026/agenda.html#week-8",
-    "href": "pages/2026/agenda.html#week-8",
-    "title": "Agenda (2026)",
-    "section": "Week 8",
-    "text": "Week 8\nLecture (February 23): Monte Carlo Methods in Inference\nLive February 23 code\nTutorial (February 24): Practice questions for Quiz 4\nDeadlines:\n\nQuiz 4 is due on Friday February 27 (11:59pm).\nBasic implementation check is due on Wednesday February 25 (11:59pm)."
-  },
-  {
-    "objectID": "pages/2026/agenda.html#week-9",
-    "href": "pages/2026/agenda.html#week-9",
-    "title": "Agenda (2026)",
-    "section": "Week 9",
-    "text": "Week 9\nLecture (March 2): Re-sampling Techniques\nLive March 2 code\nTutorial (March 3): Practice questions for Term Test 2\nDeadlines:\n\nPackage compiling is due on Wednesday March 4 (11:59pm)."
-  },
-  {
-    "objectID": "pages/2026/agenda.html#week-10",
-    "href": "pages/2026/agenda.html#week-10",
-    "title": "Agenda (2026)",
-    "section": "Week 10",
-    "text": "Week 10\nLecture (March 9): TERM TEST 2\nTutorial (March 10): Practice questions for Quiz 5\nDeadlines:\n\nQuiz 5 is due on Friday March 13 (11:59pm).\nWebsite prototype is due on Wednesday March 11 (11:59pm)."
-  },
-  {
-    "objectID": "pages/2026/agenda.html#week-11",
-    "href": "pages/2026/agenda.html#week-11",
-    "title": "Agenda (2026)",
-    "section": "Week 11",
-    "text": "Week 11\nLecture (March 16): Probability density estimation / Optimization\nLive March 16 code\nTutorial (March 17): Practice questions for Quiz 7 (Q 1-3)\nDeadlines:\n\nQuiz 6 is due on Friday March 20 (11:59pm)."
-  },
-  {
-    "objectID": "pages/2026/agenda.html#week-12",
-    "href": "pages/2026/agenda.html#week-12",
-    "title": "Agenda (2026)",
-    "section": "Week 12",
-    "text": "Week 12\nLecture (March 23): Optimization\nLive March 23 code\nWe did not finish the additional EM algorithm question (the code is incomplete). We will finish it next lecture.\nTutorial (March 24): Practice questions for Quiz 7 (Q 4-5)\nDeadlines:\n\nQuiz 7 is due on Friday March 27 (11:59pm).\nFinal implementation is due on Wednesday March 25 (11:59pm)."
-  },
-  {
-    "objectID": "pages/2026/agenda.html#week-13",
-    "href": "pages/2026/agenda.html#week-13",
-    "title": "Agenda (2026)",
-    "section": "Week 13",
-    "text": "Week 13\nLecture (March 30): Finishing up the EM Algorithm & Final Exam Review\nTutorial (March 31): Final Exam Review"
-  },
-  {
-    "objectID": "home.html",
-    "href": "home.html",
-    "title": "Welcome!",
-    "section": "",
-    "text": "Welcome to the Winter 2027 STA380H5 site!\nMost of the notes will be posted on this website instead of Quercus/Canvas. Ben Recht said it best:\n“Using Canvas means that course content lives behind an obnoxious campus IT firewall.”\nOther reasons for having our own website instead of Quercus:\n\nYou can access this content easily after you graduate.\nYou can access this website while Canvas is hacked, meaning you have no excuse to not study for term tests or complete your assignments.\nYou can access the content even if you’re not a student. I personally love observing other course websites to see what’s being taught!"
-  },
-  {
-    "objectID": "pages/2026/lectures.html",
-    "href": "pages/2026/lectures.html",
-    "title": "Lectures (2026)",
-    "section": "",
-    "text": "Although the 2026 notes are uploaded here as a reference, please do not rely on them. The 2027 notes will differ, as I plan on changing some of the content.\nI understand the lecture times are late at night, and many people may be sick during the winter session. There will be a zoom link for the live lectures, although I encourage students to arrive physically as I will not be monitoring the zoom chat (and it is harder for me to answer questions.)\nSolutions to lecture notes will be posted upon completion of a section. Recordings may be uploaded on Quercus but no promises (in case a file gets corrupted, quality is poor, etc.)\nI recommend against rushing everything until last second. The assessments will be difficult if you do not come to lecture regularly and ask questions. The examinations should be reasonable otherwise.\n\nUnit 1: Generating Random Variables\nLecture Notes\nLecture Notes (Solution Version)\nThe codes below were my prepared notes. Some of them differ significantly from lecture, where I am coding on the spot. (The live code can be found in the agenda.)\nR Code - Inverse Transform\nR Code - Acceptance Rejection\nR Code - Convolution\nR Code - Mixtures\nPrioritize the quiz preparation questions and the quiz questions themselves, but additional recommended additional problems (posted on Quercus)\nPractice 1, 2, 3, 4.\nYou do not need to worry about the Box-Muller transformation (practice 4, problem 3), as I decided to not cover this.\n\n\n\nUnit 2: Monte Carlo Integration\nLecture Notes\nThere is a typo in the above lecture notes. For instance, I forgot a coefficient 2 when adding for the covariance term (antithetic variable section). It is fixed in the solution version, which also includes additional questions.\nLecture Notes (Solution Version)\nR Codes\nSome of the solutions, particularly the additional extra problems, were only done in live lectures and are not included in the above R codes.\nFor term test 1, additional recommended practice (posted on Quercus) is practice 5, questions 1-4. However, you don’t need to worry about computing the variance until the second term test.\nFor term test 2, make sure you do the rest of practice 5 (including computing the variance), 6, 7, 8.\n\n\n\nUnit 3: Monte Carlo Methods in Inference\nLecture Notes\nThere are MASSIVE typos in the blank version that were fixed in the solution version; for instance, I accidentally mixed up the description type-I and type-II error (which everyone does at least once in their life…)\nLecture Notes (Solution Version)\nR Codes\n\n\n\nUnit 4: Resampling Techniques (includes Permutation Tests)\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\n\n\n\nUnit 5: Probability Density Estimation\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\n\n\n\nUnit 6: Optimization\nLecture Notes\nThere are minor typos in the blank version that were fixed in the solution version.\nLecture Notes (Solution Version)\nR Codes\n\n\n\nFinal Exam Review\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nDo note that most of the R codes were included in the slides."
-  },
-  {
-    "objectID": "pages/2026/test.html",
-    "href": "pages/2026/test.html",
-    "title": "Test Information",
-    "section": "",
-    "text": "I plan to have a clear outline of topics I expect students to know for the tests and supply 2-3 practice tests of a similar difficulty.\nIn general, I believe if you know genuinely how to solve questions shown in lecture, tutorials, and practice problems, then I believe there should be no problem obtaining 80%+ in the course.\nThe main issue is that I want to cover a lot of material for this course. So don’t leave everything to the last minute!"
-  },
-  {
-    "objectID": "pages/2026/test.html#quiz-1-preliminary-quiz-due-january-20th",
-    "href": "pages/2026/test.html#quiz-1-preliminary-quiz-due-january-20th",
-    "title": "Test Information",
-    "section": "Quiz 1: Preliminary Quiz (Due January 20th)",
-    "text": "Quiz 1: Preliminary Quiz (Due January 20th)\nQuiz 1 Solutions\nFor this quiz, you need to know the following concepts:\n\nHow to compute an expected value, variance, bias, and mean squared error for continuous random variables. It’s even easier if you recognize well known continuous distributions: Gaussian (also known as normal), exponential, gamma, beta.\n\nYou should know how to do this for discrete random variables as well, but it is not on the quiz.\n\nKnow the variance-bias decomposition of mean squared error.\nKnow how to compute confidence intervals.\nKnow how to derive likelihood functions and find the maximum likelihood estimator.\n\nPractice questions to prepare for quiz 1.\nUnlike the practice questions, you may be given the actual population parameter (i.e., \\(\\beta = 2\\)) such that you can insert your fill-in-the-blank answer for the mean, variance, bias, and MSE. You should hold onto your original equation (without inserting \\(\\beta\\)) as the value provided will change."
-  },
-  {
-    "objectID": "pages/2026/test.html#quiz-2-generating-random-variables",
-    "href": "pages/2026/test.html#quiz-2-generating-random-variables",
-    "title": "Test Information",
-    "section": "Quiz 2: Generating Random Variables",
-    "text": "Quiz 2: Generating Random Variables\nQuiz 2 Solutions\nAvailability period: January 22-23\nPractice questions to prepare for quiz 2."
-  },
-  {
-    "objectID": "pages/2026/test.html#quiz-3-monte-carlo-integration",
-    "href": "pages/2026/test.html#quiz-3-monte-carlo-integration",
-    "title": "Test Information",
-    "section": "Quiz 3: Monte Carlo Integration",
-    "text": "Quiz 3: Monte Carlo Integration\nQuiz 3 Solutions\nAvailability period: January 29-30\nPractice questions to prepare for quiz 3.\nNote that this quiz only covers the first half of the second unit. In retrospect, I should have created eight quizzes instead of seven, but I did not want to give too many assessments the same week of the test.\nNonetheless, the below material is needed for term test 2.\nPractice questions for second half of unit 2.\nThere is a typo in 2.a) where I say Uniform(0, 1), but I meant Uniform(0, 10)."
-  },
-  {
-    "objectID": "pages/2026/test.html#quiz-4-monte-carlo-methods-in-inference",
-    "href": "pages/2026/test.html#quiz-4-monte-carlo-methods-in-inference",
-    "title": "Test Information",
-    "section": "Quiz 4: Monte Carlo Methods in Inference",
-    "text": "Quiz 4: Monte Carlo Methods in Inference\nQuiz 4 Solutions\nNote that for the quiz, I should have said “Monte Carlo estimate(s) for the MLE/UMVUE”. This did not affect students’ scores, as given the m/c options, it is clear that only the parametric bootstrapped samples were constructed but not the total average of all of them.\nAvailability period: February 26-27\nPractice questions to prepare for quiz 4."
-  },
-  {
-    "objectID": "pages/2026/test.html#quiz-5-re-sampling-techniques",
-    "href": "pages/2026/test.html#quiz-5-re-sampling-techniques",
-    "title": "Test Information",
-    "section": "Quiz 5: Re-sampling Techniques",
-    "text": "Quiz 5: Re-sampling Techniques\nQuiz 5 Solutions\nAvailability period: March 5-6\nPractice questions to prepare for quiz 5."
-  },
-  {
-    "objectID": "pages/2026/test.html#quiz-6-probability-density-estimation",
-    "href": "pages/2026/test.html#quiz-6-probability-density-estimation",
-    "title": "Test Information",
-    "section": "Quiz 6: Probability density estimation",
-    "text": "Quiz 6: Probability density estimation\nQuiz 6 Solutions\nAvailability period: March 20-27\nThere will be no practice quiz for probability density estimation. You can just rely on the lecture slides."
-  },
-  {
-    "objectID": "pages/2026/test.html#quiz-7-optimization",
-    "href": "pages/2026/test.html#quiz-7-optimization",
-    "title": "Test Information",
-    "section": "Quiz 7: Optimization",
-    "text": "Quiz 7: Optimization\nQuiz 7 Solutions\nAvailability period: March 26-27\nPractice questions to prepare for quiz 7."
-  },
-  {
-    "objectID": "pages/2026/test.html#coding-expectations",
-    "href": "pages/2026/test.html#coding-expectations",
-    "title": "Test Information",
-    "section": "Coding Expectations",
-    "text": "Coding Expectations\nYou are expected to know how to code in R by hand for the term tests. You do not need to memorize a bunch of different functions and perfectly make plots. Most of the coding in R is to demonstrate that you know how to write the algorithms taught in lecture. In particular, students should be familiar with the following functions and how to do the following tasks:\n\nSetting a seed: set.seed()\nVariable assignment, either &lt;- or =\nInitialize a vector: x &lt;- c()\nBasic math operators & common functions\n\nAddition: +\nSubtraction: -\nMultiplication: *\nDivision: /\nExponents: ^ or **\nExponential: exp()\nNatural Logarithm: log()\n\nBasic logic operators (i.e., or: |, and: &, as well as &gt;=, ==, &lt;=, &gt;, &lt;)\nSimulate from a standard uniform distribution runif() and standard Gaussian rnorm(). We will give function and argument descriptions IF we require anything else similar to these. Examples of what we would PROVIDE, IF NEEDED, are below:\n\nUniform(a, b), N(mu = a, sigma = b), etc.\ndensity, dnorm(), quantile qnorm(), cdf pnorm(), etc.\nSimulations from other distributions such as gamma rgamma(), beta rbeta(), etc.\n\nWrite if/else statements, and ifelse()\nWrite for and while loops\nWrite functions and include arguments and the return() statement(s)\nWriting comments; use # before writing them\n(Not for term test 1) Loading a library: library(package_name)\n(Not for term test 1) Initializing matrices matrix()\n(Not for term test 1) Operations that can be performed on matrices. For example, if X is a matrix than exp(X) will apply the exponential function on every single value within the matrix X.\n(Final examination only) How to use optimize() and optim()."
-  },
-  {
-    "objectID": "pages/2026/test.html#term-test-1",
-    "href": "pages/2026/test.html#term-test-1",
-    "title": "Test Information",
-    "section": "Term Test 1",
-    "text": "Term Test 1\nSOLUTIONS FOR THE TERM TEST\nPractice Test Version A | Practice Test Version B\nThe formula sheet for term test 1 will be different from term test 2 and the final exam.\nPractice tests are for students to get a general idea of the topics that may be asked and expectations.\nFor this term test, students should be comfortable with the following:\n\nPre-requisite material that have been shown during lecture (i.e., cdf, pdf, expected value, etc.)\nAll derivations and R codes regarding the inverse-transform and acceptance-rejection method as outlined in lecture and practice problems.\nGiven a transformation or convolution (i.e., if provided the relationship between a standard Gaussian and a chisquare distribution), students should be able to write in R code how to generate the requested distribution.\nUnderstand how mixture models work for generating random variables, the code used to generate them, and the difference between mixture and convolutions.\nIntroductory Monte Carlo methods for numerically estimating integrals (Section 1 of Unit 2 slides.) Both the written algorithm and how to code.\nUnderstanding how to use the SLLN (mostly for simple Monte Carlo methods).\n\nStudents will NOT be asked to do or remember the following:\n\nDerive a proof that heavily relies on analysis; i.e., the first proof done in lecture.\nTrick questions regarding whether the inverse-transform or the acceptance-rejection method is applicable or preferred in certain cases.\nMemorize all different combinations of transformations and convolutions between distributions; these will be supplied. Consult the practice test for examples.\nThe following definitions: convergence in probability and almost sure convergence.\nPlotting in R.\n\nRecommended preparation:\nIn order, where the first items are highly recommended.\n\nComplete both practice tests.\nRedo the practice quizzes.\nRedo the lecture slides (proof questions).\nRedo the tutorial problems.\nRedo the lecture slides (example questions).\nSee additional practice problems 2, 3, 4, and 5 — but for problem 5, do only questions 1 and 2. (Posted on Quercus only.) Do not worry about the box-muller transformation.\n\nMy approach for making problems:\nIf you are unsatisfied with the amount of practice questions, part of the beauty of this course is it’s quite feasible to make your own problems and double check with computations. You will learn a decent amount by trying to use these methods with different distributions that you pick online, especially to understand when inverse-transformation should be used and when acceptance-rejection is better.\nWhen I was making questions for the inverse-transform method, I essentially looked at undergraduate textbooks in 2nd probability for some simple distributions with a closed form cdf to try to simulate values.\nFor the acceptance-rejection method, I looked at common probability distributions that do not have a proper closed form and tried to simulate from them.\nConvolution methods are straightforward; I would recommend attempting every type of convolution I listed on the lecture slides to simulate.\nSimilarly, you may try different combinations of mixtures and simulate against the true density.\nSimple Monte Carlo methods are the easiest to make problems for, as we’re essentially estimating integrals. Simply search up any integral practice problem sheet of a first-year calculus class and instead of integrating, try to use the simple algorithm and compare to the true integral. For a more practical use case, you can just search for integrals without a closed form."
-  },
-  {
-    "objectID": "pages/2026/test.html#term-test-2",
-    "href": "pages/2026/test.html#term-test-2",
-    "title": "Test Information",
-    "section": "Term Test 2",
-    "text": "Term Test 2\nSOLUTIONS FOR THE TERM TEST\nPractice Test Version A | Practice Test Version B\nDO NOT BRING YOUR OWN FORMULA SHEET.\nThe formula sheet for term test 2 contains less R codes. At this point, we expect you to have practiced more.\nFor this term test, students should be comfortable with the remainder of the content from Unit 2 and the entirely of Unit 3. These include:\n\nThe Monte Carlo hit or miss approach.\nFacts regarding the empirical CDF.\nImportance Sampling approach. (We will choose the importance function for you.)\nAntithetic variables approach.\nCompute Monte Carlo estimates for the mean, standard error, MSE, confidence levels, type-I error, type-II error.\nCompute Monte Carlo estimates for any provided expression.\nUnderstand what a actually p-value is.\n\nStudents will NOT be asked to do or remember the following:\n\nThe following definitions: weak convergence, convergence in distribution.\nDerive the UMVUE. If the UMVUE is mentioned, it will be supplied.\nDerive the rejection region (RR) using the NP Lemma. If you are asked to write code for estimating type-I or type-II error, you will be explicitly given the rejection region, similar to the practice tests.\n\nThis test will be calculated out of 27 points. This test has bonus questions, hence, it is possible to get an additional 3 points. The bonus questions are relevant to STA256/STA260 material.\nRecommended preparation:\nIn order, where the first items are highly recommended.\n\nComplete both practice tests.\nPractice questions for second half of unit 2 and quiz 4.\nRedo the lecture slides (example questions).\nRedo Quercus quiz 4.\n\nSee additional practice problems 5, 6, 7, and 8 — but for problem 5, do only questions 3 to 6. (Posted on Quercus only.)"
-  },
-  {
-    "objectID": "pages/2026/test.html#final-exam",
-    "href": "pages/2026/test.html#final-exam",
-    "title": "Test Information",
-    "section": "Final Exam",
-    "text": "Final Exam\nPractice Final Exam Version A | Practice Final Exam Version B\nClick here to see the attached formula sheet.\nThe final exam has been approved and the details of this page are accurate.\nIn general, the final exam will be cumulative, but with extra weight towards content past the first two term tests.\nYou do not need to know Unit 5 for the final exam. It is included in the formula sheet in case you were paranoid.\n\nFinal Exam Outline\nBelow is a detailed what students should expect from the actual term test.\nQuestion 1 [18 marks]: EM algorithm computation (Unit 6). There should be no surprise here.\nQuestion 2 [10 marks]: Coding question either from Unit 4 or Unit 6. You will likely have a sufficiently prepared R coding formula sheet to answer this question.\nQuestion 3 [10 marks]: Proof question related to Unit 4 that you have not seen before. Practice exams A and B will have similar, “never seen” before proof questions.\nQuestion 4 [5 marks]: Question related to Unit 1. May either be a computational or a proof question. You should have had adequate preparation of Unit 1 material from the first term test.\nQuestion 5 [7 marks]: Question related to Unit 2 material. May either be a computational or a proof question. You should have had adequate preparation of Unit 2 material from both the first and second term test.\nQuestion 6 [10 marks]: Either a proof question related to Unit 2 material OR a short answer question explaining differences between some concepts of the course. Refer to the practice exams for an example of either.\n\n\nFormula Sheet Policy (FINAL EXAM ONLY)\nWe will supply a formula sheet with common distribution functions (exponential, gamma, normal) and some extra useful information.\nFor the R coding portion, students are allowed to bring their own formula sheet.\nYou may bring one (1) formula sheet to the FINAL exam, subject to all of the following rules.\nPhysical Format\n\nExactly one standard letter-size page (8.5″ × 11″)\nDouble-sided (both sides may be used)\nCan be typed, handwritten, or a combination of both\nWritten or printed in English only\n\nPermitted Content\nThe formula sheet may contain R programming content ONLY, including:\n\nR function calls\nR syntax reminders\nShort comments explaining the purpose of R code\nCommon R workflows or templates (e.g., loops, function definitions, plotting structure). You may copy all codes relating to the EM algorithm, Newton-Rapshon algorithm, KS permutation tests, etc.\n\nProhibited Content\nThe formula sheet must NOT contain:\n\nMathematical formulas written in standard mathematical notation (e.g., integrals, summations, likelihoods, distributions written symbolically)\nStatistical definitions or theory stated in words (e.g., “the MLE is…”, “a p-value is…”)\nStep-by-step algorithms written in plain English\nExam-style answers, worked examples, or interpretations\n\nTo clarify, the answers or worked examples are specifically referring to short-answer solutions. You can add code R regarding the use of the jackknife, but you cannot insert the proof that the jackknife mean is equal to the sample mean.\n\n\nRule of thumb: If it is not valid R code or an R comment directly explaining that code, it does not belong on the formula sheet.\nOther Policies\nYou are allowed to share, copy, or reproduce another student’s formula sheet.\nThe instructor will inspect formula sheets during the exam, confiscate any sheet that violates these rules, and treat violations as an academic integrity issue."
+    "objectID": "pages/2027/project/peer_review.html#low-ratings",
+    "href": "pages/2027/project/peer_review.html#low-ratings",
+    "title": "Peer Review",
+    "section": "Low Ratings",
+    "text": "Low Ratings\nIf your average rating is 2.5 or below, I will review your contributions on GitHub, including commits, pull requests, issues, and code review. I will also consider your teammates’ comments and any other evidence of work you wish to share (e.g., writing, testing, or design). The nature and quality of your work matter more than the number of commits.\nA low rating alone does not reduce your project mark. If the review shows that you contributed far less than your teammates, I may reduce your individual project mark. You will first see the evidence and have a chance to respond."
   },
   {
     "objectID": "pages/2027/agenda.html",
@@ -413,88 +245,270 @@
     "text": "Week 13\nLecture (April 7): Optimization (EM Algorithm)\nTutorial (April 7): TBD\nDeadlines:\n\nPackage synthesis and pkgdown website is due on Wednesday April 7 (11:59pm).\nPeer review is due on Thursday April 8 (11:59pm)."
   },
   {
-    "objectID": "pages/2027/project/peer_review.html",
-    "href": "pages/2027/project/peer_review.html",
-    "title": "Peer Review",
+    "objectID": "pages/2027/agenda.html#week-14",
+    "href": "pages/2027/agenda.html#week-14",
+    "title": "Agenda (2027)",
+    "section": "Week 14",
+    "text": "Week 14\nLecture (April 14): Markov Chain Monte Carlo (MCMC)\nTutorial (April 14): Final Exam Review"
+  },
+  {
+    "objectID": "pages/2026/test.html",
+    "href": "pages/2026/test.html",
+    "title": "Test Information",
     "section": "",
-    "text": "Due date: April 8, 2027 at 11:59pm\nWeight: 2%\nFor this checkpoint, you will rate each of your teammates’ contributions to the project. This mark is individual, and your ratings are confidential. Only the teaching team and I see them.\nYou must submit a peer review to receive a mark. If you do not, you receive 0, regardless of how your teammates rated you."
+    "text": "I plan to have a clear outline of topics I expect students to know for the tests and supply 2-3 practice tests of a similar difficulty.\nIn general, I believe if you know genuinely how to solve questions shown in lecture, tutorials, and practice problems, then I believe there should be no problem obtaining 80%+ in the course.\nThe main issue is that I want to cover a lot of material for this course. So don’t leave everything to the last minute!"
   },
   {
-    "objectID": "pages/2027/project/peer_review.html#example",
-    "href": "pages/2027/project/peer_review.html#example",
-    "title": "Peer Review",
-    "section": "Example",
-    "text": "Example\nAnna Ly (lyanna2) is in Group 3 with three teammates. She submits the following rows in a file named Group3_lyanna2.xlsx.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nGroup\nRater_ID\nRater_Name\nTeammate_ID\nTeammate_Name\nContribution\nReliability\nCommunication\nProblem_Solving\nComment\n\n\n\n\nGroup 3\nlyanna2\nAnna Ly\ntemblaya\nAlex Tremblay\n4\n5\n4\n4\n\n\n\nGroup 3\nlyanna2\nAnna Ly\nnairp\nPriya Nair\n5\n5\n5\n5\nDid everything!\n\n\nGroup 3\nlyanna2\nAnna Ly\nleej12\nJordan Lee\n2\n2\n3\n3"
+    "objectID": "pages/2026/test.html#quiz-1-preliminary-quiz-due-january-20th",
+    "href": "pages/2026/test.html#quiz-1-preliminary-quiz-due-january-20th",
+    "title": "Test Information",
+    "section": "Quiz 1: Preliminary Quiz (Due January 20th)",
+    "text": "Quiz 1: Preliminary Quiz (Due January 20th)\nQuiz 1 Solutions\nFor this quiz, you need to know the following concepts:\n\nHow to compute an expected value, variance, bias, and mean squared error for continuous random variables. It’s even easier if you recognize well known continuous distributions: Gaussian (also known as normal), exponential, gamma, beta.\n\nYou should know how to do this for discrete random variables as well, but it is not on the quiz.\n\nKnow the variance-bias decomposition of mean squared error.\nKnow how to compute confidence intervals.\nKnow how to derive likelihood functions and find the maximum likelihood estimator.\n\nPractice questions to prepare for quiz 1.\nUnlike the practice questions, you may be given the actual population parameter (i.e., \\(\\beta = 2\\)) such that you can insert your fill-in-the-blank answer for the mean, variance, bias, and MSE. You should hold onto your original equation (without inserting \\(\\beta\\)) as the value provided will change."
   },
   {
-    "objectID": "pages/2027/project/peer_review.html#low-ratings",
-    "href": "pages/2027/project/peer_review.html#low-ratings",
-    "title": "Peer Review",
-    "section": "Low Ratings",
-    "text": "Low Ratings\nIf your average rating is 2.5 or below, I will review your contributions on GitHub, including commits, pull requests, issues, and code review. I will also consider your teammates’ comments and any other evidence of work you wish to share (e.g., writing, testing, or design). The nature and quality of your work matter more than the number of commits.\nA low rating alone does not reduce your project mark. If the review shows that you contributed far less than your teammates, I may reduce your individual project mark. You will first see the evidence and have a chance to respond."
+    "objectID": "pages/2026/test.html#quiz-2-generating-random-variables",
+    "href": "pages/2026/test.html#quiz-2-generating-random-variables",
+    "title": "Test Information",
+    "section": "Quiz 2: Generating Random Variables",
+    "text": "Quiz 2: Generating Random Variables\nQuiz 2 Solutions\nAvailability period: January 22-23\nPractice questions to prepare for quiz 2."
   },
   {
-    "objectID": "pages/2027/project/proposal.html",
-    "href": "pages/2027/project/proposal.html",
-    "title": "Proposal",
+    "objectID": "pages/2026/test.html#quiz-3-monte-carlo-integration",
+    "href": "pages/2026/test.html#quiz-3-monte-carlo-integration",
+    "title": "Test Information",
+    "section": "Quiz 3: Monte Carlo Integration",
+    "text": "Quiz 3: Monte Carlo Integration\nQuiz 3 Solutions\nAvailability period: January 29-30\nPractice questions to prepare for quiz 3.\nNote that this quiz only covers the first half of the second unit. In retrospect, I should have created eight quizzes instead of seven, but I did not want to give too many assessments the same week of the test.\nNonetheless, the below material is needed for term test 2.\nPractice questions for second half of unit 2.\nThere is a typo in 2.a) where I say Uniform(0, 1), but I meant Uniform(0, 10)."
+  },
+  {
+    "objectID": "pages/2026/test.html#quiz-4-monte-carlo-methods-in-inference",
+    "href": "pages/2026/test.html#quiz-4-monte-carlo-methods-in-inference",
+    "title": "Test Information",
+    "section": "Quiz 4: Monte Carlo Methods in Inference",
+    "text": "Quiz 4: Monte Carlo Methods in Inference\nQuiz 4 Solutions\nNote that for the quiz, I should have said “Monte Carlo estimate(s) for the MLE/UMVUE”. This did not affect students’ scores, as given the m/c options, it is clear that only the parametric bootstrapped samples were constructed but not the total average of all of them.\nAvailability period: February 26-27\nPractice questions to prepare for quiz 4."
+  },
+  {
+    "objectID": "pages/2026/test.html#quiz-5-re-sampling-techniques",
+    "href": "pages/2026/test.html#quiz-5-re-sampling-techniques",
+    "title": "Test Information",
+    "section": "Quiz 5: Re-sampling Techniques",
+    "text": "Quiz 5: Re-sampling Techniques\nQuiz 5 Solutions\nAvailability period: March 5-6\nPractice questions to prepare for quiz 5."
+  },
+  {
+    "objectID": "pages/2026/test.html#quiz-6-probability-density-estimation",
+    "href": "pages/2026/test.html#quiz-6-probability-density-estimation",
+    "title": "Test Information",
+    "section": "Quiz 6: Probability density estimation",
+    "text": "Quiz 6: Probability density estimation\nQuiz 6 Solutions\nAvailability period: March 20-27\nThere will be no practice quiz for probability density estimation. You can just rely on the lecture slides."
+  },
+  {
+    "objectID": "pages/2026/test.html#quiz-7-optimization",
+    "href": "pages/2026/test.html#quiz-7-optimization",
+    "title": "Test Information",
+    "section": "Quiz 7: Optimization",
+    "text": "Quiz 7: Optimization\nQuiz 7 Solutions\nAvailability period: March 26-27\nPractice questions to prepare for quiz 7."
+  },
+  {
+    "objectID": "pages/2026/test.html#coding-expectations",
+    "href": "pages/2026/test.html#coding-expectations",
+    "title": "Test Information",
+    "section": "Coding Expectations",
+    "text": "Coding Expectations\nYou are expected to know how to code in R by hand for the term tests. You do not need to memorize a bunch of different functions and perfectly make plots. Most of the coding in R is to demonstrate that you know how to write the algorithms taught in lecture. In particular, students should be familiar with the following functions and how to do the following tasks:\n\nSetting a seed: set.seed()\nVariable assignment, either &lt;- or =\nInitialize a vector: x &lt;- c()\nBasic math operators & common functions\n\nAddition: +\nSubtraction: -\nMultiplication: *\nDivision: /\nExponents: ^ or **\nExponential: exp()\nNatural Logarithm: log()\n\nBasic logic operators (i.e., or: |, and: &, as well as &gt;=, ==, &lt;=, &gt;, &lt;)\nSimulate from a standard uniform distribution runif() and standard Gaussian rnorm(). We will give function and argument descriptions IF we require anything else similar to these. Examples of what we would PROVIDE, IF NEEDED, are below:\n\nUniform(a, b), N(mu = a, sigma = b), etc.\ndensity, dnorm(), quantile qnorm(), cdf pnorm(), etc.\nSimulations from other distributions such as gamma rgamma(), beta rbeta(), etc.\n\nWrite if/else statements, and ifelse()\nWrite for and while loops\nWrite functions and include arguments and the return() statement(s)\nWriting comments; use # before writing them\n(Not for term test 1) Loading a library: library(package_name)\n(Not for term test 1) Initializing matrices matrix()\n(Not for term test 1) Operations that can be performed on matrices. For example, if X is a matrix than exp(X) will apply the exponential function on every single value within the matrix X.\n(Final examination only) How to use optimize() and optim()."
+  },
+  {
+    "objectID": "pages/2026/test.html#term-test-1",
+    "href": "pages/2026/test.html#term-test-1",
+    "title": "Test Information",
+    "section": "Term Test 1",
+    "text": "Term Test 1\nSOLUTIONS FOR THE TERM TEST\nPractice Test Version A | Practice Test Version B\nThe formula sheet for term test 1 will be different from term test 2 and the final exam.\nPractice tests are for students to get a general idea of the topics that may be asked and expectations.\nFor this term test, students should be comfortable with the following:\n\nPre-requisite material that have been shown during lecture (i.e., cdf, pdf, expected value, etc.)\nAll derivations and R codes regarding the inverse-transform and acceptance-rejection method as outlined in lecture and practice problems.\nGiven a transformation or convolution (i.e., if provided the relationship between a standard Gaussian and a chisquare distribution), students should be able to write in R code how to generate the requested distribution.\nUnderstand how mixture models work for generating random variables, the code used to generate them, and the difference between mixture and convolutions.\nIntroductory Monte Carlo methods for numerically estimating integrals (Section 1 of Unit 2 slides.) Both the written algorithm and how to code.\nUnderstanding how to use the SLLN (mostly for simple Monte Carlo methods).\n\nStudents will NOT be asked to do or remember the following:\n\nDerive a proof that heavily relies on analysis; i.e., the first proof done in lecture.\nTrick questions regarding whether the inverse-transform or the acceptance-rejection method is applicable or preferred in certain cases.\nMemorize all different combinations of transformations and convolutions between distributions; these will be supplied. Consult the practice test for examples.\nThe following definitions: convergence in probability and almost sure convergence.\nPlotting in R.\n\nRecommended preparation:\nIn order, where the first items are highly recommended.\n\nComplete both practice tests.\nRedo the practice quizzes.\nRedo the lecture slides (proof questions).\nRedo the tutorial problems.\nRedo the lecture slides (example questions).\nSee additional practice problems 2, 3, 4, and 5 — but for problem 5, do only questions 1 and 2. (Posted on Quercus only.) Do not worry about the box-muller transformation.\n\nMy approach for making problems:\nIf you are unsatisfied with the amount of practice questions, part of the beauty of this course is it’s quite feasible to make your own problems and double check with computations. You will learn a decent amount by trying to use these methods with different distributions that you pick online, especially to understand when inverse-transformation should be used and when acceptance-rejection is better.\nWhen I was making questions for the inverse-transform method, I essentially looked at undergraduate textbooks in 2nd probability for some simple distributions with a closed form cdf to try to simulate values.\nFor the acceptance-rejection method, I looked at common probability distributions that do not have a proper closed form and tried to simulate from them.\nConvolution methods are straightforward; I would recommend attempting every type of convolution I listed on the lecture slides to simulate.\nSimilarly, you may try different combinations of mixtures and simulate against the true density.\nSimple Monte Carlo methods are the easiest to make problems for, as we’re essentially estimating integrals. Simply search up any integral practice problem sheet of a first-year calculus class and instead of integrating, try to use the simple algorithm and compare to the true integral. For a more practical use case, you can just search for integrals without a closed form."
+  },
+  {
+    "objectID": "pages/2026/test.html#term-test-2",
+    "href": "pages/2026/test.html#term-test-2",
+    "title": "Test Information",
+    "section": "Term Test 2",
+    "text": "Term Test 2\nSOLUTIONS FOR THE TERM TEST\nPractice Test Version A | Practice Test Version B\nDO NOT BRING YOUR OWN FORMULA SHEET.\nThe formula sheet for term test 2 contains less R codes. At this point, we expect you to have practiced more.\nFor this term test, students should be comfortable with the remainder of the content from Unit 2 and the entirely of Unit 3. These include:\n\nThe Monte Carlo hit or miss approach.\nFacts regarding the empirical CDF.\nImportance Sampling approach. (We will choose the importance function for you.)\nAntithetic variables approach.\nCompute Monte Carlo estimates for the mean, standard error, MSE, confidence levels, type-I error, type-II error.\nCompute Monte Carlo estimates for any provided expression.\nUnderstand what a actually p-value is.\n\nStudents will NOT be asked to do or remember the following:\n\nThe following definitions: weak convergence, convergence in distribution.\nDerive the UMVUE. If the UMVUE is mentioned, it will be supplied.\nDerive the rejection region (RR) using the NP Lemma. If you are asked to write code for estimating type-I or type-II error, you will be explicitly given the rejection region, similar to the practice tests.\n\nThis test will be calculated out of 27 points. This test has bonus questions, hence, it is possible to get an additional 3 points. The bonus questions are relevant to STA256/STA260 material.\nRecommended preparation:\nIn order, where the first items are highly recommended.\n\nComplete both practice tests.\nPractice questions for second half of unit 2 and quiz 4.\nRedo the lecture slides (example questions).\nRedo Quercus quiz 4.\n\nSee additional practice problems 5, 6, 7, and 8 — but for problem 5, do only questions 3 to 6. (Posted on Quercus only.)"
+  },
+  {
+    "objectID": "pages/2026/test.html#final-exam",
+    "href": "pages/2026/test.html#final-exam",
+    "title": "Test Information",
+    "section": "Final Exam",
+    "text": "Final Exam\nPractice Final Exam Version A | Practice Final Exam Version B\nClick here to see the attached formula sheet.\nThe final exam has been approved and the details of this page are accurate.\nIn general, the final exam will be cumulative, but with extra weight towards content past the first two term tests.\nYou do not need to know Unit 5 for the final exam. It is included in the formula sheet in case you were paranoid.\n\nFinal Exam Outline\nBelow is a detailed what students should expect from the actual term test.\nQuestion 1 [18 marks]: EM algorithm computation (Unit 6). There should be no surprise here.\nQuestion 2 [10 marks]: Coding question either from Unit 4 or Unit 6. You will likely have a sufficiently prepared R coding formula sheet to answer this question.\nQuestion 3 [10 marks]: Proof question related to Unit 4 that you have not seen before. Practice exams A and B will have similar, “never seen” before proof questions.\nQuestion 4 [5 marks]: Question related to Unit 1. May either be a computational or a proof question. You should have had adequate preparation of Unit 1 material from the first term test.\nQuestion 5 [7 marks]: Question related to Unit 2 material. May either be a computational or a proof question. You should have had adequate preparation of Unit 2 material from both the first and second term test.\nQuestion 6 [10 marks]: Either a proof question related to Unit 2 material OR a short answer question explaining differences between some concepts of the course. Refer to the practice exams for an example of either.\n\n\nFormula Sheet Policy (FINAL EXAM ONLY)\nWe will supply a formula sheet with common distribution functions (exponential, gamma, normal) and some extra useful information.\nFor the R coding portion, students are allowed to bring their own formula sheet.\nYou may bring one (1) formula sheet to the FINAL exam, subject to all of the following rules.\nPhysical Format\n\nExactly one standard letter-size page (8.5″ × 11″)\nDouble-sided (both sides may be used)\nCan be typed, handwritten, or a combination of both\nWritten or printed in English only\n\nPermitted Content\nThe formula sheet may contain R programming content ONLY, including:\n\nR function calls\nR syntax reminders\nShort comments explaining the purpose of R code\nCommon R workflows or templates (e.g., loops, function definitions, plotting structure). You may copy all codes relating to the EM algorithm, Newton-Rapshon algorithm, KS permutation tests, etc.\n\nProhibited Content\nThe formula sheet must NOT contain:\n\nMathematical formulas written in standard mathematical notation (e.g., integrals, summations, likelihoods, distributions written symbolically)\nStatistical definitions or theory stated in words (e.g., “the MLE is…”, “a p-value is…”)\nStep-by-step algorithms written in plain English\nExam-style answers, worked examples, or interpretations\n\nTo clarify, the answers or worked examples are specifically referring to short-answer solutions. You can add code R regarding the use of the jackknife, but you cannot insert the proof that the jackknife mean is equal to the sample mean.\n\n\nRule of thumb: If it is not valid R code or an R comment directly explaining that code, it does not belong on the formula sheet.\nOther Policies\nYou are allowed to share, copy, or reproduce another student’s formula sheet.\nThe instructor will inspect formula sheets during the exam, confiscate any sheet that violates these rules, and treat violations as an academic integrity issue."
+  },
+  {
+    "objectID": "pages/2026/lectures.html",
+    "href": "pages/2026/lectures.html",
+    "title": "Lectures (2026)",
     "section": "",
-    "text": "Example: See the example proposal and its files on GitHub. Coloured text in the example PDF contains comments for you; it should not appear in your own proposal.\nDue date: March 3, 2027 at 11:59pm\nWeight: 1%\nFor this checkpoint, you will describe your project in more detail. Build on the README.md you wrote for group formation, and see the project outline for the requirements of your topic.\nYou do not need to permanently commit to the details in your proposal, and your finished package may look different. The goal is to give your group a direction to work towards."
+    "text": "Although the 2026 notes are uploaded here as a reference, please do not rely on them. The 2027 notes will differ, as I plan on changing some of the content.\nI understand the lecture times are late at night, and many people may be sick during the winter session. There will be a zoom link for the live lectures, although I encourage students to arrive physically as I will not be monitoring the zoom chat (and it is harder for me to answer questions.)\nSolutions to lecture notes will be posted upon completion of a section. Recordings may be uploaded on Quercus but no promises (in case a file gets corrupted, quality is poor, etc.)\nI recommend against rushing everything until last second. The assessments will be difficult if you do not come to lecture regularly and ask questions. The examinations should be reasonable otherwise.\n\nUnit 1: Generating Random Variables\nLecture Notes\nLecture Notes (Solution Version)\nThe codes below were my prepared notes. Some of them differ significantly from lecture, where I am coding on the spot. (The live code can be found in the agenda.)\nR Code - Inverse Transform\nR Code - Acceptance Rejection\nR Code - Convolution\nR Code - Mixtures\nPrioritize the quiz preparation questions and the quiz questions themselves, but additional recommended additional problems (posted on Quercus)\nPractice 1, 2, 3, 4.\nYou do not need to worry about the Box-Muller transformation (practice 4, problem 3), as I decided to not cover this.\n\n\n\nUnit 2: Monte Carlo Integration\nLecture Notes\nThere is a typo in the above lecture notes. For instance, I forgot a coefficient 2 when adding for the covariance term (antithetic variable section). It is fixed in the solution version, which also includes additional questions.\nLecture Notes (Solution Version)\nR Codes\nSome of the solutions, particularly the additional extra problems, were only done in live lectures and are not included in the above R codes.\nFor term test 1, additional recommended practice (posted on Quercus) is practice 5, questions 1-4. However, you don’t need to worry about computing the variance until the second term test.\nFor term test 2, make sure you do the rest of practice 5 (including computing the variance), 6, 7, 8.\n\n\n\nUnit 3: Monte Carlo Methods in Inference\nLecture Notes\nThere are MASSIVE typos in the blank version that were fixed in the solution version; for instance, I accidentally mixed up the description type-I and type-II error (which everyone does at least once in their life…)\nLecture Notes (Solution Version)\nR Codes\n\n\n\nUnit 4: Resampling Techniques (includes Permutation Tests)\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\n\n\n\nUnit 5: Probability Density Estimation\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\n\n\n\nUnit 6: Optimization\nLecture Notes\nThere are minor typos in the blank version that were fixed in the solution version.\nLecture Notes (Solution Version)\nR Codes\n\n\n\nFinal Exam Review\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nDo note that most of the R codes were included in the slides."
   },
   {
-    "objectID": "pages/2027/project/proposal.html#project-topic",
-    "href": "pages/2027/project/proposal.html#project-topic",
-    "title": "Proposal",
-    "section": "1. Project Topic",
-    "text": "1. Project Topic\nState the topic number and name from the project outline, or “Original idea”. I must have already approved your topic."
-  },
-  {
-    "objectID": "pages/2027/project/proposal.html#statistical-concept",
-    "href": "pages/2027/project/proposal.html#statistical-concept",
-    "title": "Proposal",
-    "section": "2. Statistical Concept",
-    "text": "2. Statistical Concept\nIn your own words, briefly explain the method your package will implement. State which distributions, hypothesis test, estimators, or statistics you will use.\nIf you are using an original topic that I have approved, this section will be longer than others. You must briefly describe the theory, purpose, and formulas your R functions will be based off of."
-  },
-  {
-    "objectID": "pages/2027/project/proposal.html#simulation-or-dataset",
-    "href": "pages/2027/project/proposal.html#simulation-or-dataset",
-    "title": "Proposal",
-    "section": "3. Simulation or Dataset",
-    "text": "3. Simulation or Dataset\nState whether your project uses pure simulation or a dataset.\nIf you use a dataset,\n\nIt must come from a published research article. Data Dryad and Zenodo are good places to look.\nCite the source, state its license, and briefly describe the variables you will use.\nIf your group cannot decide on a dataset, I may assign one, which you must use."
-  },
-  {
-    "objectID": "pages/2027/project/proposal.html#planned-functions",
-    "href": "pages/2027/project/proposal.html#planned-functions",
-    "title": "Proposal",
-    "section": "4. Planned Functions",
-    "text": "4. Planned Functions\nList the main functions your package will export. For each one, describe\n\nWhat it does.\nIts arguments.\nWhat it returns (e.g., a numeric vector, a data frame, or a plot).\n\nYour functions must cover the minimum requirements for your topic. Remember that you will write your algorithms from scratch, so explain briefly the main steps of your algorithm."
-  },
-  {
-    "objectID": "pages/2027/project/proposal.html#checking-your-results",
-    "href": "pages/2027/project/proposal.html#checking-your-results",
-    "title": "Proposal",
-    "section": "5. Checking Your Results",
-    "text": "5. Checking Your Results\nDescribe how you will check that your functions work. For example, you could compare simulated values to the theoretical mean and variance, or compare your test statistic to the one from a built-in R function."
-  },
-  {
-    "objectID": "pages/2027/project/proposal.html#generative-ai-statement",
-    "href": "pages/2027/project/proposal.html#generative-ai-statement",
-    "title": "Proposal",
-    "section": "6. Generative AI Statement",
-    "text": "6. Generative AI Statement\nAt the end of your proposal, state exactly what you used generative AI for. If you did not use it, state that you did not use it."
-  },
-  {
-    "objectID": "pages/2027/project/proposal.html#references",
-    "href": "pages/2027/project/proposal.html#references",
-    "title": "Proposal",
-    "section": "References",
-    "text": "References\n\nInclude as many relevant references as possible.\nCite R, along with any R packages you plan to use (run citation() and citation(\"packageName\") in R).\nEvery reference that is not a textbook must include a DOI link. If there is no DOI, provide a valid URL. If there is neither, you cannot use the source.\nYou may use any citation style, as long as you use it consistently.\nReferences do not count towards the two-page limit."
-  },
-  {
-    "objectID": "pages/coursefor.html",
-    "href": "pages/coursefor.html",
-    "title": "Who This Course is For",
+    "objectID": "home.html",
+    "href": "home.html",
+    "title": "Welcome!",
     "section": "",
-    "text": "TL;DR:\n\nThis course is crucial if you are planning graduate studies in statistics, especially if you do a thesis.\nIf you are only interested in doing ML and AI, this course is not needed. I recommend STA314 and STA315 instead. The CS courses, CSC311 and CSC413 are even better. However, if you need an extra statistics course for your degree, this is a better choice than time series analysis, survival analysis, etc.\nThis course has an emphasis on theoretical aspects, however, unlike other iterations of the course, there is also a large coding aspect. Coding skills are applicable. The project will give you a nice project to add to a resume, and you will confidently call yourself an R coder.\nThis is not a bird course, but you also shouldn’t be annihilated, as long as you regularly keep up with the material.\n\n\n\nLong Answer\nRecently, people have been recommending students to take this course. Furthermore, the course description mentions that computational methods play a central role in modern statistics and machine learning.\nThe former is undeniably true; you will employ computational statistics techniques in your thesis.\nI genuinely think if you take the course with me, you will be prepared for the coding aspects for most graduate programs in statistics, and your thesis supervisor should be satisfied with your R background.\nThe latter, referring to the machine learning aspect, is not necessarily true. They can be useful for machine learning, but it is not directly related the same way as the other statistics courses, STA314 and STA315 are. The CS courses are especially (and even more) relevant, such as CSC311 and CSC413. You may benefit from learning elementary Monte Carlo methods, bootstrap & jackknife, and numerical optimization.\nHowever, I would not be surprised if you never directly employ these approaches. Furthermore, most numerical optimization techniques are advanced; I will just mention how to use them in R. I’ll only cover the Newton Raphson and EM algorithms in detail.\nUnlike past iterations of the course, I highly believe statistics students should know how to code. You will need this skill for a career and modern graduate studies.\nHence, the project has a heavy R coding component, and there will be a coding aspect for the examinations. Don’t be too alarmed; the test page details what I expect students to be able to write by hand!\nAs an instructor, my teaching philosophy is as follows:\n\nI strive for students to know more than me when I was at their stage of their undergraduate career.\nA course should only be as difficult as the material being taught. The tests should be a reflection of the course content. I am not fond of “gotcha!” questions or are artificially difficult due to complicated computations.\nI want students to be adequately prepared for graduate studies, and/or be a sufficient R programmer.\n\nClearly, this will not be a bird course, and I am ambitious with the material being taught. But I don’t want students to drown and be worried about their GPA. At the same time, I want you to feel confident with the course content. Hence, the pacing may feel fast but I will be super clear with expectations for the examination to help ease the stress for students.\n\n\nReason for R\nIf you are getting into the ML and AI space, most things are done in python and you don’t need R.\nHowever, this is a statistics course. Most statistics research is done in R, not python.\nR is a good programming language for statisticians; and overall has a less barrier for entry for package development. Statisticians are not trying to be engineers. We mostly want to obtain the relevant numerical analysis for our statistical models.\nAfter all, it takes significantly less setup and lines of code for to obtain statistical information for a linear model and to graph a histogram in R than python\nThere has been recent development for python libraries to perform linear mixed modelling and structural equation models. However, these are not as well known in the statistics community (and uncertain of any possible issues for models of high dimensions or a more complicated covariance structure.)\nMost people should know both. There are already a lot of computer science courses that use python, and most undergraduate courses will not focus on R programming as much as this one."
+    "text": "Welcome to the Winter 2027 STA380H5 site!\nMost of the notes will be posted on this website instead of Quercus/Canvas. Ben Recht said it best:\n“Using Canvas means that course content lives behind an obnoxious campus IT firewall.”\nOther reasons for having our own website instead of Quercus:\n\nYou can access this content easily after you graduate.\nYou can access this website while Canvas is hacked, meaning you have no excuse to not study for term tests or complete your assignments.\nYou can access the content even if you’re not a student. I personally love observing other course websites to see what’s being taught!"
+  },
+  {
+    "objectID": "pages/2026/agenda.html",
+    "href": "pages/2026/agenda.html",
+    "title": "Agenda (2026)",
+    "section": "",
+    "text": "Plans may change. This includes what we have completed week by week."
+  },
+  {
+    "objectID": "pages/2026/agenda.html#week-1",
+    "href": "pages/2026/agenda.html#week-1",
+    "title": "Agenda (2026)",
+    "section": "Week 1",
+    "text": "Week 1\nLecture (January 5): Generating Random Variables (Inverse Transform)\nIn this lecture we covered all of the inverse-transform methods, although we skipped the recursive question regarding the logarithmic distribution due to time.\nLive January 5 code\nThe typo was that I used n when I should have used m when generating from the uniform distribution.\nIn the lecture I initially argued that we should be using the floor() function (for the geometric distribution question), but then in my past notes I used ceiling(). Analysing the answer a bit further, it is likely the case that we must take the ceiling() because the geometric distribution has a support that starts at 1, not 0, and thus a ceiling guarantees the value of \\(x\\)$x$ will be at least 1.\nThe first thing we proved in class is admittedly an analysis proof; I handwaved it. Since MAT337 is not a pre-requisite, you do not need to know the proof. However, you should understand how to do the rest of the proofs in this unit.\nTutorial (Cancelled; Recording Instead): Practice questions for preliminary Quiz 1\nNo assessments due, but the preliminary quiz is open. You should do it before it’s too late!"
+  },
+  {
+    "objectID": "pages/2026/agenda.html#week-2",
+    "href": "pages/2026/agenda.html#week-2",
+    "title": "Agenda (2026)",
+    "section": "Week 2",
+    "text": "Week 2\nLecture (January 12): Generating Random Variables\nLecture was relatively smooth, but there was an issue with zoom where my screen automatically stopped sharing my screen.\nWe finished unit 1!\nLive January 12 code\nTutorial (January 13): Practice questions for Quiz 2\nNo assessments due, but the preliminary quiz is open. You should do it before it’s too late!"
+  },
+  {
+    "objectID": "pages/2026/agenda.html#week-3",
+    "href": "pages/2026/agenda.html#week-3",
+    "title": "Agenda (2026)",
+    "section": "Week 3",
+    "text": "Week 3\nLecture (January 19): Monte Carlo Integration\nWe finished the material included in the first term test and the first quiz. That being said, it is highly recommended to keep following the material, as the rest of the unit is quite helpful for understanding the big picture. (Also, just a warning that test 2 is harder than test 1 due to the nature of the material.)\nTowards the end I had a typo and a student kindly corrected me after lecture ended. In lecture, I did\nvar &lt;- mean((hit - est)^2)/n^2\nwhen really, I should have done\nvar &lt;- mean((hit - est)^2)/n\nbecause the mean() accounts for the division by n once.\nEdit January 23: for some reason in my memory I recall that I misspoke “any estimator” instead of “any sample mean estimator” for the CLT… Hopefully you knew what I meant.\nLive January 19 code\nTutorial (January 20): Practice questions for Quiz 3\nDeadlines:\n\nPreliminary Quiz is due on Tuesday January 20 (11:59pm).\nQuiz 2 is due on Friday January 23 (11:59pm)."
+  },
+  {
+    "objectID": "pages/2026/agenda.html#week-4",
+    "href": "pages/2026/agenda.html#week-4",
+    "title": "Agenda (2026)",
+    "section": "Week 4",
+    "text": "Week 4\nLecture (January 26): Snow day. Lecture was cancelled.\nTutorial (January 27): Practice questions for Term Test 1\nDeadlines:\n\nQuiz 3 is due on Friday January 30 (11:59pm)."
+  },
+  {
+    "objectID": "pages/2026/agenda.html#week-5",
+    "href": "pages/2026/agenda.html#week-5",
+    "title": "Agenda (2026)",
+    "section": "Week 5",
+    "text": "Week 5\nLecture (February 2): Term Test 1\nTutorial (February 3): Question 2 and 3 from the additional Monte Carlo practice questions. (This is the second half of unit 2. It is found under quiz 3 information.) If time permits and the audience prefers, go over the solutions of the actual term test.\nDeadlines:\n\nGroup formation is due on Wednesday February 4 (11:59pm)."
+  },
+  {
+    "objectID": "pages/2026/agenda.html#week-6",
+    "href": "pages/2026/agenda.html#week-6",
+    "title": "Agenda (2026)",
+    "section": "Week 6",
+    "text": "Week 6\nLecture (February 9): Monte Carlo Integration\nLive February 9 code\nI mentioned about how there is no variance-bias tradeoff. While this is not related to the course material, you should care about this and read about it here.\nTutorial (February 10): Complete the rest of the additional Monte Carlo practice questions.\nDeadlines:\n\nProposal is due on Wednesday February 11 (11:59pm)."
+  },
+  {
+    "objectID": "pages/2026/agenda.html#week-7",
+    "href": "pages/2026/agenda.html#week-7",
+    "title": "Agenda (2026)",
+    "section": "Week 7",
+    "text": "Week 7\nREADING WEEK! ENJOY YOUR HOLIDAY!"
+  },
+  {
+    "objectID": "pages/2026/agenda.html#week-8",
+    "href": "pages/2026/agenda.html#week-8",
+    "title": "Agenda (2026)",
+    "section": "Week 8",
+    "text": "Week 8\nLecture (February 23): Monte Carlo Methods in Inference\nLive February 23 code\nTutorial (February 24): Practice questions for Quiz 4\nDeadlines:\n\nQuiz 4 is due on Friday February 27 (11:59pm).\nBasic implementation check is due on Wednesday February 25 (11:59pm)."
+  },
+  {
+    "objectID": "pages/2026/agenda.html#week-9",
+    "href": "pages/2026/agenda.html#week-9",
+    "title": "Agenda (2026)",
+    "section": "Week 9",
+    "text": "Week 9\nLecture (March 2): Re-sampling Techniques\nLive March 2 code\nTutorial (March 3): Practice questions for Term Test 2\nDeadlines:\n\nPackage compiling is due on Wednesday March 4 (11:59pm)."
+  },
+  {
+    "objectID": "pages/2026/agenda.html#week-10",
+    "href": "pages/2026/agenda.html#week-10",
+    "title": "Agenda (2026)",
+    "section": "Week 10",
+    "text": "Week 10\nLecture (March 9): TERM TEST 2\nTutorial (March 10): Practice questions for Quiz 5\nDeadlines:\n\nQuiz 5 is due on Friday March 13 (11:59pm).\nWebsite prototype is due on Wednesday March 11 (11:59pm)."
+  },
+  {
+    "objectID": "pages/2026/agenda.html#week-11",
+    "href": "pages/2026/agenda.html#week-11",
+    "title": "Agenda (2026)",
+    "section": "Week 11",
+    "text": "Week 11\nLecture (March 16): Probability density estimation / Optimization\nLive March 16 code\nTutorial (March 17): Practice questions for Quiz 7 (Q 1-3)\nDeadlines:\n\nQuiz 6 is due on Friday March 20 (11:59pm)."
+  },
+  {
+    "objectID": "pages/2026/agenda.html#week-12",
+    "href": "pages/2026/agenda.html#week-12",
+    "title": "Agenda (2026)",
+    "section": "Week 12",
+    "text": "Week 12\nLecture (March 23): Optimization\nLive March 23 code\nWe did not finish the additional EM algorithm question (the code is incomplete). We will finish it next lecture.\nTutorial (March 24): Practice questions for Quiz 7 (Q 4-5)\nDeadlines:\n\nQuiz 7 is due on Friday March 27 (11:59pm).\nFinal implementation is due on Wednesday March 25 (11:59pm)."
+  },
+  {
+    "objectID": "pages/2026/agenda.html#week-13",
+    "href": "pages/2026/agenda.html#week-13",
+    "title": "Agenda (2026)",
+    "section": "Week 13",
+    "text": "Week 13\nLecture (March 30): Finishing up the EM Algorithm & Final Exam Review\nTutorial (March 31): Final Exam Review"
+  },
+  {
+    "objectID": "pages/2026/practice.html",
+    "href": "pages/2026/practice.html",
+    "title": "Practice Problems",
+    "section": "",
+    "text": "Unit 1: Generating Random Variables\nTBA…\n\n\nUnit 2: Monte Carlo Integration\nTBA…\n\n\nUnit 3: Re-sampling Techniques\nTBA…\n\n\nUnit 4: Permutation Testing\nTBA…\n\n\nUnit 5: Probability Density Function Estimation\nTBA…\n\n\nUnit 6: Optimization\nTBA…"
+  },
+  {
+    "objectID": "pages/2026/tutorial.html",
+    "href": "pages/2026/tutorial.html",
+    "title": "Tutorial Information (2026)",
+    "section": "",
+    "text": "All notes and information provided on this page are managed by the teaching assistant, Ting Lin.\n\nTutorial 1:\nThe first tutorial was cancelled because currently Ting is out of the country. However, the recording is on Quercus in the same location as the lecture recordings.\nTutorial 1 Notes\n\nTutorial 2:\nDue to the limited time, we were unable to cover all the questions in Tutorial 2. Please try the remaining questions on your own since this will be very helpful for the test/exam.\nTutorial 2 Notes\n\nTutorial 3:\nImportant updates:\nThere were a few typos in the solutions for Question 1. The instructor has updated them, so please refer to the latest version of Practice 3.\nDuring the tutorial, I didn’t notice the issue. By the time I realized where the typos were at the end of the tutorial, most of the students had already left. So please don’t worry if you didn’t understand the issue. I will go over this question, including the Monte Carlo estimation, next time.\nI have also updated the notes for Tutorial 3 as shown below.\nTutorial 3 Notes\n\nTutorial 4:\nThe recording of tutorial 4 has been posted on Quercus, please post your questions on piazza if needed.\nGod luck for the Term Test 1. :)\nTutorial 4 Notes\n\nTutorial 5:\nThese are the notes for Tutorial 5. I would like to clarify part (c) of Question 1 again, I mentioned that \\[g(x)=10*u_i*ln(u_i)\\] and one student asked why.\nHere is the explanation: \\[\\theta=\\int_0^{10} xln(x)dx=E[g(X)]\\] and by MC method, we rewrite it as\n\\[\\theta=10 \\int_0^{10} \\frac{1}{10}xln(x)dx = \\int_0^{10} 10*\\frac{1}{10}xln(x)dx =  E_{U(0,10)}[g(X)]=\\int g(X) * \\frac{1}{10} dx\\]\nwhich is the \\(g(X)\\) times the density of \\(Uniform(0,10)\\), \\(\\frac{1}{10}\\).\nAnd for proof question, if you used \\(E[X_i]\\) or \\(Var[X_i]\\), that is fine as well.\nTutorial 5 Notes\n\nTutorial 6:\nThe notes for Tutorial 6. :)\nTutorial 6 Notes\n\nTutorial 7:\nThe notes for Tutorial 7. Please review how to derive the MLE as well as Likelihood Ratio Test.\nTutorial 7 Notes\n\nTutorial 8:\nThe notes for Tutorial 8. I mentioned some important points for preparing for Term Test 2 today. Please make sure to review them. Good luck next week. :)\nTutorial 8 Notes\n\nThere is a small typo in question 3 part a. It should be: \\(1 - \\exp(-1/\\theta)\\)\nFor the final question, there was a typo for generating values of theta. I have fixed this in both practice tests. For the TA’s solution, assume that the code IN THE QUESTION was:\nn &lt;- 30\nalpha &lt;- 0.05\ntheta &lt;- 3 # instead of theta &lt;- 2...\nm &lt;- 10^4\n\nTutorial 9:\nThere is no handwritten notes for Tutorial 9. Here is the R script I used for the tutorial. The recording of tutorial 9 has been posted on Quercus, and when I was recording, an error popped up on my laptop, that is why there are two videos. If you have any questions, please post them on piazza if needed. Have a great weekend. :)\nTutorial 9 Notes\n\nTutorial 10:\nPlease find the handwritten notes and R script for Tutorial 10 below. ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧\nTutorial 10 Handwritten Notes\nTutorial 10 R script\n\nTutorial 11:\nPlease find the handwritten notes and R script for Tutorial 11 attached below. You may also wish to review the Newton–Raphson method from Tutorial 10 if needed. ₍^ &gt;⩊&lt; ^₎Ⳋ ✧\nTutorial 11 Handwritten Notes\nTutorial 11 R script\n\nTutorial 12:\nHere is the note from the last tutorial. Thank you so much to all the students who have consistently attended tutorials every week throughout the term. I hope you all achieve nice grades on the final exam.\nGood luck! ✧｡٩(ˊᗜˋ )و✧*｡\nTutorial 12 Notes"
+  },
+  {
+    "objectID": "pages/2027/lectures.html",
+    "href": "pages/2027/lectures.html",
+    "title": "Lectures (2027)",
+    "section": "",
+    "text": "Solutions to lecture notes will be posted upon completion of a section. Recordings may be uploaded on Quercus but no promises (in case a file gets corrupted, quality is poor, etc.)\n\nUnit 1: Generating Random Variables\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nAdditional notes / recommended practice: TBD\n\n\n\nUnit 2: Monte Carlo Integration\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nAdditional notes / recommended practice: TBD\n\n\n\nUnit 3: Monte Carlo Methods in Inference\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nAdditional notes / recommended practice: TBD\n\n\n\nUnit 4: Resampling Techniques (includes Permutation Tests)\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nAdditional notes / recommended practice: TBD\n\n\n\nUnit 5: Probability Density Estimation\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nAdditional notes / recommended practice: TBD\n\n\n\nUnit 6: Optimization\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nAdditional notes / recommended practice: TBD\n\n\n\nUnit 7: Markov Chain Monte Carlo (MCMC)\nLecture Notes\nLecture Notes (Solution Version)\nR Codes\nAdditional notes / recommended practice: TBD\n\n\n\nFinal Exam Review\nLecture Notes\nLecture Notes (Solution Version)\nR Codes"
+  },
+  {
+    "objectID": "pages/2027/project/project_outline.html",
+    "href": "pages/2027/project/project_outline.html",
+    "title": "R Package Project Outline",
+    "section": "",
+    "text": "Example: See the example R package repository on GitHub for what a finished project looks like. Each checkpoint page links to the matching folder.\nIn this project, you will develop an R package on a computational statistics topic. You may select a topic from course material or, with my approval, from more advanced material.\nYou will work in groups of four to six students and use GitHub throughout the project. You are responsible for forming your own group without my assistance."
+  },
+  {
+    "objectID": "pages/2027/project/project_outline.html#project-theme-1-random-variable-generation",
+    "href": "pages/2027/project/project_outline.html#project-theme-1-random-variable-generation",
+    "title": "R Package Project Outline",
+    "section": "Project Theme 1: Random Variable Generation",
+    "text": "Project Theme 1: Random Variable Generation\n1. Inverse-Transform Method\n\nWrite functions that simulate from at least two distributions (these will appear in your project title and distinguish your work from other groups).\nProvide a function that plots a histogram of the simulated values against the true density.\nProvide a function that returns a table comparing the simulated mean and variance to their theoretical values.\n\n2. Acceptance-Rejection Method\n\nFollow the same requirements as in Topic 1.\n\n3. Convolution Methods\n\nFollow the same requirements as in Topic 1, adjusted for one distribution.\nChoose a distribution with well-known results (e.g., the sum of squared i.i.d. standard normal variables follows a chi-square distribution, and the sum of i.i.d. exponential variables follows a gamma distribution).\n\n4. Mixture Methods\n\nApply the method to one type of mixture (e.g., mixtures of normal or gamma distributions).\nEnsure your functions support mixtures of various sizes, including mixtures with at least five components.\nProvide a function that plots a density histogram of the simulated values. You do not need to compare it to the true density.\nProvide a function that returns the simulated mean and variance. You do not need to compare these to theoretical values."
+  },
+  {
+    "objectID": "pages/2027/project/project_outline.html#project-theme-2-monte-carlo-inference",
+    "href": "pages/2027/project/project_outline.html#project-theme-2-monte-carlo-inference",
+    "title": "R Package Project Outline",
+    "section": "Project Theme 2: Monte Carlo Inference",
+    "text": "Project Theme 2: Monte Carlo Inference\n5. (Advanced) Monte Carlo Simulation of a Hypothesis Test\n\nSelect a specific hypothesis test and a distribution for the data.\nWrite functions that estimate the Type I error rate, Type II error rate, and power of the test.\nInclude a relevant visualization. For example, graph the distribution of \\(p\\)$p$-values with a vertical line at the significance level alpha.\n\n6. (Advanced) Monte Carlo Simulation with Alternative Loss Functions\n\nChoose a loss function other than mean squared error (MSE), such as mean absolute error, Huber loss, or Log-Cosh loss.\nCompare the results under your chosen loss function to those under MSE.\nCompare at least two estimators (e.g., the sample mean and sample median).\n\n7. (Advanced) Monte Carlo Analysis of Estimator Performance\n\nEvaluate estimators using a criterion other than a loss function, such as the Pitman closeness criterion.\nCompare at least two estimators."
+  },
+  {
+    "objectID": "pages/2027/project/project_outline.html#project-theme-3-resampling-methods",
+    "href": "pages/2027/project/project_outline.html#project-theme-3-resampling-methods",
+    "title": "R Package Project Outline",
+    "section": "Project Theme 3: Resampling Methods",
+    "text": "Project Theme 3: Resampling Methods\n8. (Advanced) Bootstrap Confidence Interval\n\nSelect a dataset from a published research article and cite the source. Suitable repositories include Data Dryad and Zenodo. Include the dataset in your package, provided its license allows it, and document it.\nWrite a function that constructs a bootstrap confidence interval for your chosen statistic.\nInclude a visualization, such as a histogram with vertical dotted lines at the interval endpoints.\n\n9. (Advanced, +1) Permutation Test\n\nSelect and include a dataset as in Topic 8. It must contain two distinct groups suitable for a two-sample comparison.\nChoose the test statistic for your permutation procedure (e.g., mean difference, Kolmogorov-Smirnov statistic, or Cramér-von Mises statistic).\nWrite a function that performs the test and reports the p-value. State clearly whether you reject or fail to reject the null hypothesis.\nInclude a visualization of the permutation distribution of the test statistic, with a vertical line at the observed value."
+  },
+  {
+    "objectID": "pages/2027/tutorial.html",
+    "href": "pages/2027/tutorial.html",
+    "title": "Tutorial Information (2027)",
+    "section": "",
+    "text": "All notes and information provided on this page are managed by the teaching assistant, TBD.\n\nTutorial 1:\nTBD\n\nTutorial 2:\nTBD\n\nTutorial 3:\nTBD\n\nTutorial 4:\nTBD\n\nTutorial 5:\nTBD\n\nTutorial 6:\nTBD\n\nTutorial 7:\nTBD\n\nTutorial 8:\nTBD\n\nTutorial 9:\nTBD\n\nTutorial 10:\nTBD\n\nTutorial 11:\nTBD\n\nTutorial 12:\nTBD"
+  },
+  {
+    "objectID": "pages/other/project_examples_2026.html",
+    "href": "pages/other/project_examples_2026.html",
+    "title": "2026 Project Examples",
+    "section": "",
+    "text": "In Winter 2026, the course project was to build an R Shiny website. That was a one-year experiment. From 2027 onwards, the project is to build an R package instead, because I believe the course content is more appropriate for a package than for a Shiny website. See the 2027 project outline for details.\nI still want to honour what students have done, so here are some of the amazing final projects from that term.\nProject: Monte Carlo Simulation of a Hypothesis Test of Binomially Distributed Samples by Junyi Hou, Siling Cheng, Feiyang Xue, Tianhong Shen, and Valerie Pan.\nProject: Monte Carlo Study of the Bias–Variance Tradeoff in Regression Models by Jizheng Huang, Kai Rui Zhu, Tianchen Xu, and Victor Jiang.\nProject: VaR calculator for Stock Portfolio through Monte Carlo and Geometric Brownian Motion by Jeffrey Huang and Sun Jia Wei.\nProject: Computing Empirical and Theoretical Autocorrelation of Time Series Models by Devesh Aggarwal, Daniel Cowley, Esteban Gonzalez, Arnav Nagzirkar, Khushal Patel, and Sohaib Sajid.\nProject: Monte Carlo Study of the Bias–Variance Tradeoff in k-NN by Jiachen Chen, Jintong Li, Yuxi Ren, and Yiwen Zhao.\nProject: Bootstrap Estimate of Boston Housing Data by Jiawei Cao, Clara Huang, Qi Wang, and Jimmy Yang Yang.\nProject: Time Series Model Fitting and Diagnostic Checks by Amin Amir, Kevaan Chirag Buch, Eshan Hussain, Kevin Joseph, and Will Wang.\nProject: Bootstrap Estimate of Reaction Time using the Nintendo Wii Balance Board by Tristan Copplestone and Jacob Gipp.\nBrief disclaimer: groups had a minimum of 4 students. Some final group sizes are smaller as some students opted out of the project in the middle of the course."
   },
   {
     "objectID": "pages/other/ref.html",
@@ -586,19 +600,5 @@
     "title": "Package Synthesis and pkgdown Website",
     "section": "10. Package Check",
     "text": "10. Package Check\nRun devtools::check() before you submit. Your package must have no errors and no warnings, and no significant notes.\nNotes need more judgement, since some are harmless and some point to real problems. A note is significant if it flags a problem in your own package, such as undocumented arguments, missing imports, undefined global variables, or invalid DESCRIPTION fields. A note about files outside the package, such as the one below, is usually not significant. For example, you may see\n❯ checking top-level files ... NOTE\n  Non-standard files/directories found at top level:\n    ‘submissions’\nI will not penalize notes like this one. If you are unsure whether a note is significant, email me before the deadline."
-  },
-  {
-    "objectID": "pages/2027/agenda.html#week-14",
-    "href": "pages/2027/agenda.html#week-14",
-    "title": "Agenda (2027)",
-    "section": "Week 14",
-    "text": "Week 14\nLecture (April 14): Markov Chain Monte Carlo (MCMC)\nTutorial (April 14): Final Exam Review"
-  },
-  {
-    "objectID": "pages/other/project_examples_2026.html",
-    "href": "pages/other/project_examples_2026.html",
-    "title": "2026 Project Examples",
-    "section": "",
-    "text": "In Winter 2026, the course project was to build an R Shiny website. That was a one-year experiment. From 2027 onwards, the project is to build an R package instead, because I believe the course content is more appropriate for a package than for a Shiny website. See the 2027 project outline for details.\nI still want to honour what students have done, so here are some of the amazing final projects from that term.\nProject: Monte Carlo Simulation of a Hypothesis Test of Binomially Distributed Samples by Junyi Hou, Siling Cheng, Feiyang Xue, Tianhong Shen, and Valerie Pan.\nProject: Monte Carlo Study of the Bias–Variance Tradeoff in Regression Models by Jizheng Huang, Kai Rui Zhu, Tianchen Xu, and Victor Jiang.\nProject: VaR calculator for Stock Portfolio through Monte Carlo and Geometric Brownian Motion by Jeffrey Huang and Sun Jia Wei.\nProject: Computing Empirical and Theoretical Autocorrelation of Time Series Models by Devesh Aggarwal, Daniel Cowley, Esteban Gonzalez, Arnav Nagzirkar, Khushal Patel, and Sohaib Sajid.\nProject: Monte Carlo Study of the Bias–Variance Tradeoff in k-NN by Jiachen Chen, Jintong Li, Yuxi Ren, and Yiwen Zhao.\nProject: Bootstrap Estimate of Boston Housing Data by Jiawei Cao, Clara Huang, Qi Wang, and Jimmy Yang Yang.\nProject: Time Series Model Fitting and Diagnostic Checks by Amin Amir, Kevaan Chirag Buch, Eshan Hussain, Kevin Joseph, and Will Wang.\nProject: Bootstrap Estimate of Reaction Time using the Nintendo Wii Balance Board by Tristan Copplestone and Jacob Gipp.\nBrief disclaimer: groups had a minimum of 4 students. Some final group sizes are smaller as some students opted out of the project in the middle of the course."
   }
 ]
