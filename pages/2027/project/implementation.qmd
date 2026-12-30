@@ -4,6 +4,8 @@ format: html
 editor: visual
 ---
 
+**Example:** [See the example with all of the file components on GitHub](https://github.com/annahuynhly/sta380package.example/tree/main/submissions/2027/BasicImplementation).
+
 **Due date:** March 24, 2027 at 11:59pm
 
 **Weight:** 4%
@@ -115,10 +117,6 @@ Remember that you may opt out of the project without penalty only before this de
 5.  Draft your vignette and render it.
 
 6.  Add your BibTeX references and generative AI statement.
-
-# Project Example
-
-You can find an example with all of the file components [here](https://github.com/annahuynhly/sta380package.example/tree/main/submissions/2027/BasicImplementation).
 
 # Video Tutorials
 

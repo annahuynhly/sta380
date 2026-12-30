@@ -4,6 +4,8 @@ format: html
 editor: visual
 ---
 
+**Example:** [See the example proposal and its files on GitHub](https://github.com/annahuynhly/sta380package.example/tree/main/submissions/2027/Proposal). Coloured text in the example PDF contains comments for you; it should not appear in your own proposal.
+
 **Due date:** March 3, 2027 at 11:59pm
 
 **Weight:** 1%
@@ -134,7 +136,3 @@ By default, only sources cited in your text appear in the reference list. To lis
 **Alternative: Zotero**
 
 Many researchers use [Zotero](https://www.zotero.org/). It is a powerful tool, although I find it a bit finicky with articles that do not have a [DOI](https://www.doi.org/).
-
-# Project Example
-
-You can find an example proposal and its files [here](https://github.com/annahuynhly/sta380package.example/tree/main/submissions/2027/Proposal). Coloured text in the example PDF contains comments for you; it should not appear in your own proposal.

@@ -4,6 +4,8 @@ format: html
 editor: visual
 ---
 
+**Example:** See the [example R package repository on GitHub](https://github.com/annahuynhly/sta380package.example) for what a finished project looks like. Each checkpoint page links to the matching folder.
+
 In this project, you will develop an R package on a computational statistics topic. You may select a topic from course material or, with my approval, from more advanced material.
 
 You will work in groups of four to six students and use GitHub throughout the project. You are responsible for forming your own group without my assistance.
@@ -94,7 +96,7 @@ For original ideas, I will provide a clear set of evaluation criteria after appr
 
 - Write functions that estimate the Type I error rate, Type II error rate, and power of the test.
 
-- Include a relevant visualization. For example, graph the distribution of $p$-values with a vertical line at the significance level alpha.
+- Include a relevant visualization. For example, graph the distribution of $p$\$p\$-values with a vertical line at the significance level alpha.
 
 **6. (Advanced) Monte Carlo Simulation with Alternative Loss Functions**
 
@@ -133,7 +135,7 @@ For original ideas, I will provide a clear set of evaluation criteria after appr
 # Checkpoints and Due Dates
 
 | Checkpoint | Weight | Due date |
-|--------------------------------|------------------|----------------------|
+|--------------------------------|-------------------|----------------------|
 | 1\. Group formation | 0% | February 24, 2027 at 11:59pm |
 | 2\. Proposal | 1% | March 3, 2027 at 11:59pm |
 | 3\. Function, test, and vignette implementations | 4% | March 24, 2027 at 11:59pm |

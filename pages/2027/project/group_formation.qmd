@@ -4,6 +4,8 @@ format: html
 editor: visual
 ---
 
+**Example:** [See the example group formation files on GitHub](https://github.com/annahuynhly/sta380package.example/tree/main/submissions/2027/GroupFormation).
+
 **Due date:** February 24, 2027 at 11:59pm
 
 For this checkpoint, you will form a group, create a GitHub repository, and choose a project topic. See the [project outline](project_outline.qmd) for the topic list and project requirements.

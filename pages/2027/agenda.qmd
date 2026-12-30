@@ -6,8 +6,6 @@ editor: visual
 
 Plans may change. This includes what we have completed week by week.
 
-*Template: replace every `TBD` below.*
-
 ## Week 1
 
 **Lecture (January 13):** Generating Random Variables (Inverse Transform)
